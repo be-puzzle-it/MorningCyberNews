@@ -22,17 +22,21 @@ jobs:
   episode:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: repo
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-
-      - name: Check out the feed (gh-pages)
-        uses: actions/checkout@v4
-        with:
-          ref: gh-pages
-          path: site
-          fetch-depth: 1
+      # Plain git clone instead of actions/checkout: this repo uses SHA-256 object ids,
+      # which actions/checkout cannot fetch by commit id.
+      - name: Clone repo and feed
+        working-directory: .
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          URL="https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git"
+          git clone -q --depth 1 --branch main "$URL" repo
+          git clone -q --depth 1 --branch gh-pages "$URL" repo/site
+          git -C repo rev-parse --show-object-format
 
       - uses: actions/setup-python@v5
         with:
@@ -46,7 +50,7 @@ jobs:
       - name: Cache voice
         uses: actions/cache@v4
         with:
-          path: voices
+          path: repo/voices
           key: piper-en_GB-cori-high-v1
 
       - name: Download voice
