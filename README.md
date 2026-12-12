@@ -1,14 +1,23 @@
 # Morning Cyber News
 
-Private podcast feed for the weekday CISO cyber briefing.
+Private weekday cyber security briefing, published as a podcast feed.
 
 - Feed: https://be-puzzle-it.github.io/MorningCyberNews/feed.xml
-- Instructions and sources for the briefing live in the Claude Docs document "Cyberpodcast: taak en bronnen".
+- **Edit `briefing.md`** to change focus, sources or format. The next run uses it.
 
-## How an episode is made
+## How it works
 
-1. Write the script as JSON with chapters (see `tools/build_episode.py`).
-2. `python3 tools/build_episode.py script.json episode.mp3 --voice en_GB-cori-high.onnx`
-3. `python3 tools/publish.py --mp3 episode.mp3 --date YYYY-MM-DD --title "..." --shownotes notes.md --summary "..."`
+The workflow `.github/workflows/daily-episode.yml` runs every weekday at 04:17 UTC (and on demand from the Actions tab):
 
-`publish.py` keeps the newest 14 episodes and force-pushes a single commit, so old audio does not accumulate.
+1. `tools/generate.py` asks Claude (API, with web search) to research and write the episode from `briefing.md`.
+2. `tools/build_episode.py` turns the script into an MP3 with chapters using Piper (voice en_GB-cori-high).
+3. `tools/publish.py` adds it to the feed on the `gh-pages` branch, keeps the newest 14 episodes and force-pushes that branch (so old audio does not pile up).
+
+## Settings
+
+- Secret `ANTHROPIC_API_KEY` (required).
+- Secret `PRIVATE_TERMS` (optional): comma-separated words, such as your name, that must never appear in an episode. The run asks Claude to rewrite the episode if they do, and fails rather than publish them.
+- Variable `CLAUDE_MODEL` (optional): defaults to `claude-sonnet-5-5`.
+- GitHub Pages: deploy from branch `gh-pages`, folder `/`.
+
+Remove an episode: `python3 tools/publish.py --remove YYYY-MM-DD --site <gh-pages checkout>`.
