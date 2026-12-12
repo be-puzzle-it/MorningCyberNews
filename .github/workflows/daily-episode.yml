@@ -1,0 +1,88 @@
+name: Daily episode
+
+on:
+  schedule:
+    # 04:17 UTC = 05:17 Brussels in winter, 06:17 in summer (GitHub cron runs in UTC and can start late)
+    - cron: "17 4 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Episode date (YYYY-MM-DD), empty = today"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: daily-episode
+  cancel-in-progress: false
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Check out the feed (gh-pages)
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q anthropic piper-tts markdown
+
+      - name: Cache voice
+        uses: actions/cache@v4
+        with:
+          path: voices
+          key: piper-en_GB-cori-high-v1
+
+      - name: Download voice
+        run: |
+          mkdir -p voices
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/cori/high
+          [ -s voices/en_GB-cori-high.onnx ] || curl -sSfL -o voices/en_GB-cori-high.onnx $B/en_GB-cori-high.onnx
+          [ -s voices/en_GB-cori-high.onnx.json ] || curl -sSfL -o voices/en_GB-cori-high.onnx.json $B/en_GB-cori-high.onnx.json
+
+      - name: Research and write episode
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PRIVATE_TERMS: ${{ secrets.PRIVATE_TERMS }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          EPISODE_DATE: ${{ github.event.inputs.date }}
+        run: python tools/generate.py "$RUNNER_TEMP/ep"
+
+      - name: Build audio
+        run: python tools/build_episode.py "$RUNNER_TEMP/ep/script.json" "$RUNNER_TEMP/ep/episode.mp3" --voice voices/en_GB-cori-high.onnx
+
+      - name: Publish to feed
+        run: |
+          M="$RUNNER_TEMP/ep/meta.json"
+          python tools/publish.py --mp3 "$RUNNER_TEMP/ep/episode.mp3" \
+            --date "$(jq -r .date $M)" --title "$(jq -r .title $M)" \
+            --summary "$(jq -r .summary $M)" --shownotes "$RUNNER_TEMP/ep/shownotes.md" \
+            --site site --branch gh-pages
+
+      - name: Rebuild GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed (Pages may rebuild on its own)"
+
+      - name: Keep episode as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: episode
+          path: ${{ runner.temp }}/ep
+          retention-days: 7

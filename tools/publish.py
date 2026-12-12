@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Add an episode to the private feed, rebuild feed.xml and push to GitHub Pages.
 
-Usage (run from the repo root):
+Usage (site = a checkout of the gh-pages branch):
   python3 tools/publish.py --mp3 ep.mp3 --date 2026-12-14 --title "..." \
-      --shownotes notes.md [--summary "one line"] [--no-push]
+      --shownotes notes.md --site site/ [--summary "one line"] [--no-push]
 
 Keeps the newest KEEP episodes. History is rewritten to a single commit on each
 publish so old audio does not pile up in the repo.
@@ -22,7 +22,11 @@ ap.add_argument("--shownotes")
 ap.add_argument("--remove", metavar="DATE", help="remove the episode with this --date value instead of adding one")
 ap.add_argument("--summary", default="")
 ap.add_argument("--no-push", action="store_true")
+ap.add_argument("--site", default=None, help="checkout of the Pages branch (default: repo root)")
+ap.add_argument("--branch", default="gh-pages", help="branch to force-push the site to")
 a = ap.parse_args()
+if a.site:
+    ROOT = os.path.abspath(a.site)
 
 
 def md_to_html(md):
@@ -117,9 +121,9 @@ if not a.no_push:
     subprocess.run(g + ["checkout", "-q", "--orphan", "publish-tmp"], check=True)
     subprocess.run(g + ["add", "-A"], check=True)
     subprocess.run(g + ["commit", "-qm", f"{'Remove' if a.remove else 'Episode'} {a.date}"], check=True)
-    subprocess.run(g + ["branch", "-q", "-D", "main"], check=False)
-    subprocess.run(g + ["branch", "-q", "-m", "main"], check=True)
-    subprocess.run(g + ["push", "-q", "--force", "origin", "main"], check=True)
+    subprocess.run(g + ["branch", "-q", "-D", a.branch], check=False)
+    subprocess.run(g + ["branch", "-q", "-m", a.branch], check=True)
+    subprocess.run(g + ["push", "-q", "--force", "origin", a.branch], check=True)
     print("pushed")
 if not a.remove:
     print(f"{BASE}episodes/{fname}")
