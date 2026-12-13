@@ -19,6 +19,7 @@ ap.add_argument("--mp3")
 ap.add_argument("--date")
 ap.add_argument("--title")
 ap.add_argument("--shownotes")
+ap.add_argument("--rebuild", action="store_true", help="only rebuild feed.xml and index.html")
 ap.add_argument("--remove", metavar="DATE", help="remove the episode with this --date value instead of adding one")
 ap.add_argument("--summary", default="")
 ap.add_argument("--no-push", action="store_true")
@@ -53,7 +54,11 @@ def duration(path):
 os.makedirs(os.path.join(ROOT, "episodes"), exist_ok=True)
 db_path = os.path.join(ROOT, "episodes.json")
 eps = json.load(open(db_path)) if os.path.exists(db_path) else []
-if a.remove:
+if a.rebuild:
+    a.remove = None
+    a.date = "rebuild"
+    fname = None
+elif a.remove:
     a.date = a.remove
     fname = f"morning-cyber-news-{a.remove}.mp3"
     p = os.path.join(ROOT, "episodes", fname)
@@ -114,16 +119,33 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 </rss>
 """
 open(os.path.join(ROOT, "feed.xml"), "w", encoding="utf-8").write(feed)
+
+cards = "\n".join(f"""<article><h2>{html.escape(e['title'])}</h2>
+<p class="meta">{e['seconds']//60} min &middot; {html.escape(e['summary'])}</p>
+<audio controls preload="none" src="episodes/{e['file']}"></audio>
+<details><summary>Show notes</summary>{e['notes_html']}</details></article>""" for e in eps)
+page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Morning Cyber News</title><link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>body{{font:16px/1.5 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px;background:#0b1628;color:#e8eef8}}
+a{{color:#fcd06e}}header{{display:flex;gap:16px;align-items:center}}header img{{width:96px;border-radius:12px}}
+article{{background:#12233d;border-radius:12px;padding:12px 16px;margin:16px 0}}h2{{font-size:18px;margin:0 0 4px}}
+.meta{{color:#a0b9dc;margin:0 0 8px}}audio{{width:100%}}</style></head><body>
+<header><img src="cover.png" alt=""><div><h1 style="margin:0">Morning Cyber News</h1>
+<p style="margin:0">Subscribe in a podcast app: <a href="feed.xml">{BASE}feed.xml</a></p></div></header>
+{cards or "<p>No episodes yet.</p>"}
+</body></html>"""
+open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(page)
 print(f"feed.xml: {len(eps)} episodes" + (f", newest {eps[0]['file']}" if eps else ""))
 
 if not a.no_push:
     g = ["git", "-C", ROOT, "-c", "user.name=Morning Cyber News", "-c", "user.email=noreply@anthropic.com"]
     subprocess.run(g + ["checkout", "-q", "--orphan", "publish-tmp"], check=True)
     subprocess.run(g + ["add", "-A"], check=True)
-    subprocess.run(g + ["commit", "-qm", f"{'Remove' if a.remove else 'Episode'} {a.date}"], check=True)
+    subprocess.run(g + ["commit", "-qm", f"{'Rebuild' if a.rebuild else 'Remove' if a.remove else 'Episode'} {a.date}"], check=True)
     subprocess.run(g + ["branch", "-q", "-D", a.branch], check=False)
     subprocess.run(g + ["branch", "-q", "-m", a.branch], check=True)
     subprocess.run(g + ["push", "-q", "--force", "origin", a.branch], check=True)
     print("pushed")
-if not a.remove:
+if fname and not a.remove:
     print(f"{BASE}episodes/{fname}")
