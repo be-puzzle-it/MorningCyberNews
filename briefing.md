@@ -72,6 +72,8 @@ Search each category, with several searches per category. Period: the last ~24 h
   4. Microsoft, Azure and supply chain
   5. Other news and regulation
   6. What this means for you today — 3 to 5 concrete actions for a CISO in this role
+- Write for the ear: mostly short sentences (under 25 words), one idea per sentence. Avoid parentheses, dashes, slashes and long lists inside a sentence; split them into separate sentences.
+- Do not read out tracking IDs, hashes, URLs or long codes; say "tracked by Microsoft" or similar and put the ID in the show notes. A CVE number is fine when it matters.
 - Write CVE numbers, abbreviations and numbers the way they are spoken (e.g. "C V E twenty twenty-six, one two three four"). No bullet points or markdown in the spoken text. Paraphrase sources, do not quote at length.
 
 ## Show notes

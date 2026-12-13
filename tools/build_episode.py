@@ -15,6 +15,10 @@ ap.add_argument("script")
 ap.add_argument("out")
 ap.add_argument("--voice", required=True)
 ap.add_argument("--bitrate", default="48k")
+ap.add_argument("--sentence-silence", default="0.32", help="pause after each sentence (s)")
+ap.add_argument("--length-scale", default="1.05", help=">1 speaks a bit slower")
+ap.add_argument("--paragraph-pause", type=float, default=0.65)
+ap.add_argument("--chapter-pause", type=float, default=1.4)
 a = ap.parse_args()
 
 data = json.load(open(a.script, encoding="utf-8"))
@@ -42,14 +46,15 @@ for ch in data["chapters"]:
         if not para:
             continue
         p = os.path.join(tmp, f"p{n:04d}.wav"); n += 1
-        subprocess.run(["python3", "-m", "piper", "-m", a.voice, "-f", p],
+        subprocess.run(["python3", "-m", "piper", "-m", a.voice, "-f", p,
+                        "--sentence-silence", a.sentence_silence, "--length-scale", a.length_scale],
                        input=para, text=True, check=True, capture_output=True)
         d, rate = dur(p)
         parts.append(p); t += d
         s = os.path.join(tmp, f"s{n:04d}.wav")
-        silence(s, 0.45, rate); parts.append(s); t += 0.45
+        silence(s, a.paragraph_pause, rate); parts.append(s); t += a.paragraph_pause
     s = os.path.join(tmp, f"c{n:04d}.wav")
-    silence(s, 0.9, rate); parts.append(s); t += 0.9
+    silence(s, a.chapter_pause, rate); parts.append(s); t += a.chapter_pause
     chapters.append((ch["title"], start, t))
 
 lst = os.path.join(tmp, "list.txt")
