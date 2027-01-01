@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Morning Cyber News</title>
+  <link>https://be-puzzle-it.github.io/MorningCyberNews/</link>
+  <atom:link href="https://be-puzzle-it.github.io/MorningCyberNews/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>en</language>
+  <description>Private weekday cyber security briefing for a CISO: official advisories, utility sector and Microsoft/Azure news.</description>
+  <itunes:author>Morning Cyber News</itunes:author>
+  <itunes:image href="https://be-puzzle-it.github.io/MorningCyberNews/cover.png"/>
+  <image><url>https://be-puzzle-it.github.io/MorningCyberNews/cover.png</url><title>Morning Cyber News</title><link>https://be-puzzle-it.github.io/MorningCyberNews/</link></image>
+  <itunes:category text="Technology"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+   <title>Morning Cyber News – Friday 1 January 2027</title>
+   <guid isPermaLink="false">mcn-2027-01-01</guid>
+   <pubDate>Fri, 01 Jan 2027 05:23:10 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2027-01-01.mp3" length="4694349" type="audio/mpeg"/>
+   <itunes:duration>00:13:02</itunes:duration>
+   <itunes:summary>US agencies fast-track retirement of P-256 and legacy crypto; CISA adds 12 exploited flaws to KEV including CAREL OT supervisors; GitHub Actions flaw and ZeroTier breach hit the developer supply chain.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Friday 1 January 2027</h1>
+<h2>US agencies accelerate retirement of P-256, Ed25519 and legacy crypto</h2>
+<p>NSA, CISA, NIST, ODNI and ONCD say AI-lab discoveries put some public-key cryptography at risk. Curves under 384 bits are deprecated and disallowed for new signatures and key establishment after 31 December 2027; DSA, deprecated DH groups (IKE 22–24) and pairing-based ECC need immediate mitigation. Android is moving to hybrid post-quantum TLS; Microsoft is reportedly removing trust in P-256 roots (not verified on a Microsoft page).
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html ; Security Boulevard / SecurityWeek (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-31-2026/ ; The Hacker News (media) – https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html ; Cloud Security Alliance CISO Daily Briefing (media) – https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261231/</p>
+<h2>CISA adds 12 actively exploited flaws to KEV, including CAREL boss (OT)</h2>
+<p>30 Dec: three Trellix HX Console flaws (up to CVSS 10), VMware vCenter command injection, four PaperCut NG/MF flaws; most federal deadlines 2 January. 29 Dec: GLPI, a GLPI plugin, Nu.Validator (used in the W3C breach) and CVE-2026-149358 in CAREL boss supervisors (weak built-in privileged credential, exploited as a zero-day in November; deadline 1 January).
+Sources: CISA KEV alerts (official, reported via) The Hacker News (media) – https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html and https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html ; CISA (official) – https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog</p>
+<h2>Citrix NetScaler CVE-2026-19490 mass session theft</h2>
+<p>On 24 December one operator scanned 9,337 NetScaler endpoints; 94 returned valid session cookies within about eight seconds. Patched in August. Citrix separately advised credential rotation for cloud customers after a cloud-service breach.
+Sources: The Hacker News, citing SOCRadar (media) – https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</p>
+<h2>US water utilities lose online billing after vendor incidents</h2>
+<p>Incidents at Caselle and United Systems &amp; Software disrupted billing and payment portals for municipalities and utility districts in several states; some customer records accessed. No impact on treatment or supply reported. Media only, not officially confirmed. No new public WaterISAC, E-ISAC or EE-ISAC items found in the past day.
+Sources: Security Boulevard Daily OT Security News, citing WSMV and DysruptionHub (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-31-2026/</p>
+<h2>Fronius contains ransomware attack</h2>
+<p>The Austrian inverter maker contained a limited ransomware and extortion attempt (announced 29 Dec); no customer data or grid impact reported.
+Sources: pv magazine via Security Boulevard (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-31-2026/</p>
+<h2>Background: STRUVITE / TurnTag attacks on water utility PLCs</h2>
+<p>Dragos research on TurnTag malware that rewrote tags on internet-exposed Rockwell controllers; more than 100 US water utilities affected in the summer campaign.
+Sources: BleepingComputer (media) – https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/</p>
+<h2>GitHub fixes Actions control-plane flaw</h2>
+<p>A flaw could have let attackers compromise certain Actions workflows; fix caused run delays on 30 Dec. GitHub says no user action is required; detailed report to follow.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</p>
+<h2>ZeroTier breach: recreate networks</h2>
+<p>Suspected zero-day in Legacy Central (18–22 Dec); hosted controller keys may have been accessed (no evidence). Recreate networks, re-enrol MFA, audit devices. Self-hosted controllers unaffected.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</p>
+<h2>Apache Software Foundation and Zoho breaches</h2>
+<p>ASF breached via a public Apache Syncope demo with admin credentials; Zoho confirms theft of customer contact and billing data via two social-engineered employee accounts.
+Sources: The Hacker News (media) – https://thehackernews.com/</p>
+<h2>EU elevated threat warning and NemesIIS (.NET on IIS)</h2>
+<p>ENISA, the CSIRTs Network and Europol warned on 18 Dec of elevated threat activity, including agentic AI attack frameworks; active exploitation of the NemesIIS .NET/IIS flaw. Patch, fully reboot, rotate ASP.NET machine keys.
+Sources: Cloud Security Alliance research note (media) – https://labs.cloudsecurityalliance.org/research/csa-research-note-enisa-csirts-europol-joint-statement-20261/</p>
+<h2>Regulation: UK CSR Bill near Royal Assent; France adopts NIS2 law</h2>
+<p>UK Cyber Security and Resilience Bill in final shape, Royal Assent imminent (as of 23 Dec); fines up to 4% of worldwide turnover. France adopted its NIS2/CER transposition law (~15,000 organisations, 24-hour early warning). ENISA NIS2 technical advisory consultation closes 21 January.
+Sources: Clifford Chance (media) – https://www.cliffordchance.com/briefings/2026/12/the-uks-expanded-cyber-resilience-regime-takes-its-final-shape-are-you-ready.html ; Red Tiger Security (media) – https://www.redtigersecurity.com/advisory/france-nis2-cer-resilience-law-adopted ; Lexology (media) – https://www.lexology.com/library/detail.aspx?g=b000d240-3066-48a9-87ff-1fc97ef9ff88</p>
+<h2>Frontier AI labs targeted</h2>
+<p>Google confirms Gemini 4 model code copied from a test environment using an employee credential; Anthropic blocked a similar attempt; Mistral confirmed a November sandbox intrusion. No public link between them.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html ; Cloud Security Alliance CISO Daily Briefing, citing The Record and Reuters (media) – https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261231/</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Start a crypto inventory: DSA, DH groups 22–24, pairing-based crypto now; then where products create new P-256/Ed25519 keys or signatures (2027 cut-off).</li>
+<li>Check new KEV entries (Trellix HX, vCenter, PaperCut, GLPI, CAREL boss) and NetScaler patch/EOL status.</li>
+<li>Developer supply chain: watch GitHub's Actions report, review unusual workflow runs since Christmas, recreate any ZeroTier networks.</li>
+<li>Make sure a named person can file a 24-hour NIS2 early warning during holiday cover.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Thursday 31 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-31</guid>
+   <pubDate>Thu, 31 Dec 2026 05:24:45 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-31.mp3" length="5615856" type="audio/mpeg"/>
+   <itunes:duration>00:15:35</itunes:duration>
+   <itunes:summary>Microsoft guidance on Storm-3429 Entra secret abuse, a wave of CISA KEV additions incl. CAREL, Trellix and SonicWall, and supply-chain breaches at Ansible Galaxy and Apache.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Thursday 31 December 2026</h1>
+<h2>Official advisories</h2>
+<h3>CISA KEV: GLPI, CAREL boss, Nu HTML Checker, SonicWall SMA 1000, Movable Type, Rocket RTE</h3>
+<p>CISA added seven actively exploited flaws on 29–30 December, including CAREL boss building supervisors (CVE-2026-149358, predictable privileged credentials) and the Nu HTML Checker flaw used in the W3C breach. Federal deadlines are 31 December and 1 January, with forensic triage required for several.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html ; SecurityWeek (media) – https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/</p>
+<h3>CISA adds eight more KEV entries (Trellix HX, PaperCut, VMware vCenter)</h3>
+<p>CISA's 30 December alert announces eight additions. Secondary coverage says they include the three Trellix HX console zero-days, PaperCut and vCenter, due 2 January. The CISA page could not be opened, so check the catalogue for the exact list.
+Sources: CISA (official, alert headline in search results) – https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog ; SecurityWeek (media) – https://securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks</p>
+<h3>Mass exploitation of Citrix NetScaler auth bypass (CVE-2026-19490)</h3>
+<p>Researchers say 94 of 98 vulnerable endpoints returned valid session cookies. The flaw was patched in August; patch and kill active sessions.
+Sources: The Hacker News (media) – https://thehackernews.com/ ; BleepingComputer (media, earlier CCB warning) – https://bleepingcomputer.com/news/security/hackers-target-critical-citrix-netscaler-auth-bypass-in-attacks</p>
+<h3>ENISA, EU CSIRTs Network and Europol call for more preparedness</h3>
+<p>Their joint statement warns of more exploitation and AI-enabled offensive frameworks, and an increased risk of severe disruption across member states.
+Sources: LexisNexis (media, reporting the ENISA statement) – https://www.lexisnexis.co.uk/legal/news/enisa-eu-csirts-network-europol-call-for-increased-cyber-preparedness</p>
+<h2>Utility sector and OT</h2>
+<h3>Vendor attacks disrupt billing at Tennessee and Kentucky utilities</h3>
+<p>Clarksville Gas and Water (vendor CSG), the Water Authority of Dickson County, Hopkinsville Water Environment Authority and the City of Portland (vendor Caselle) have lost billing or payment services. No data breach reported; the AI link is unconfirmed. Media reporting only.
+Sources: WSMV (media) – https://www.wsmv.com/2026/12/30/cyber-attacks-have-shut-down-billing-services-tn-ky-cities-heres-what-know/</p>
+<h3>CAREL boss supervisors exploited (building and HVAC control)</h3>
+<p>Admin access lets attackers change set points and silence alarms. Keep these devices off the internet and look for unexpected privileged logins.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</p>
+<h3>Ransomware claim against Southwest Water Authority (unconfirmed)</h3>
+<p>Booba Team claims 73 GB of stolen data. No statement from the utility.
+Sources: DeXpose (media / threat intel) – https://www.dexpose.io/booba-team-hits-southwest-water-authority-with-ransomware-attack/</p>
+<h2>Microsoft Azure and supply chain</h2>
+<h3>Storm-3429 abuses Ivanti ITSM integration secrets in Entra ID</h3>
+<p>Microsoft's 30 December guidance: review Entra audit logs from 17 December, remove all secrets the attacker added to other apps, use Conditional Access for workload identities, enable Graph activity logs and export sign-in logs now. Also: Node.js 26 JSON flaw CVE-2026-143945, upgrade to 26.15.1+.
+Sources: Microsoft Security Blog (official) – https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/ ; Microsoft Security Blog (official, 22 Dec) – https://microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</p>
+<h3>Citrix Endpoint Management: Apache Axis flaw exploited (CVE-2026-90436)</h3>
+<p>Citrix confirms exploitation of on-prem XenMobile servers; fixed in 10.15 RP15 hotfix and 10.16 RP10 hotfix. A CSA briefing reports a breach of the CEM cloud on 24 December and asks customers to rotate secrets including Entra accounts; not independently confirmed.
+Sources: Citrix CTX697472 (official) – https://support.citrix.com/external/article/CTX697472 ; Cloud Security Alliance (media / research) – https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-30/</p>
+<h3>Ansible Galaxy offline after breach</h3>
+<p>Break-in reportedly on 7 December, found 26 December. The Galaxy team confirmed an incident; whether code was altered is unknown. Verify collections pulled since 7 December and rotate keys if anything doesn't match.
+Sources: The Next Web (media) – https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline</p>
+<h3>Apache Software Foundation breached via public Syncope demo</h3>
+<p>Admin credentials on a public demo plus a default command connector led into internal systems. Apache says code and releases were not affected. Upgrade Syncope to 4.1.5/4.2.0 and remove the CMD bundle.
+Sources: Cloud Security Alliance (media / research, citing The Hacker News) – https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-30/ ; The Hacker News (media) – https://thehackernews.com/</p>
+<h3>UI-TARS MCP server flaw exploited (npm)</h3>
+<p>A CVSS 10 unauthenticated command execution flaw; the fix was never published to npm. Remove it from developer tooling.
+Sources: The Hacker News (media) – https://thehackernews.com/ ; Cloud Security Alliance (media / research) – https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-30/</p>
+<h2>Other news and regulation</h2>
+<h3>W3C breach via Nu HTML Checker</h3>
+<p>Attackers spent about 32 hours inside, reaching configuration management and source repositories. The validator stays offline into January.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</p>
+<h3>Google: Gemini 4 code copied from a testing environment</h3>
+<p>An employee credential was used to copy code; Google reports no tampering and no customer data access.
+Sources: The Hacker News (media) – https://thehackernews.com/</p>
+<h3>UK Cyber Security and Resilience Bill awaits Royal Assent</h3>
+<p>Passed Parliament on 14 December. Water and energy in scope; MSPs newly regulated; 24h/72h reporting expected. Commencement regulations not yet published. Not an official source.
+Sources: cybersecurityandresiliencebill.com (media) – https://cybersecurityandresiliencebill.com/blog/cyber-security-resilience-bill-passes-parliament</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Check Entra service principals with secrets held by SaaS tools; review changes since 17 December; export sign-in logs.</li>
+<li>Confirm no exposed, unpatched SonicWall SMA, NetScaler, Trellix HX, PaperCut or vCenter; hunt for compromise where exposed.</li>
+<li>Verify Ansible Galaxy content pulled since 7 December; remove UI-TARS packages from developer tooling.</li>
+<li>Citrix Endpoint Management users: get Citrix's position on secret rotation and rotate Entra/directory accounts it holds.</li>
+<li>Map shared billing, payment and portal vendors and plan for a multi-week outage.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Wednesday 30 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-30</guid>
+   <pubDate>Wed, 30 Dec 2026 05:29:33 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-30.mp3" length="4710179" type="audio/mpeg"/>
+   <itunes:duration>00:13:04</itunes:duration>
+   <itunes:summary>Citrix Endpoint Management cloud breach forces credential rotation, Ansible Galaxy compromise targets GitHub OAuth tokens, and SUEZ water portals stay down after a cyberattack.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Wednesday 30 December 2026</h1>
+<h2>Official advisories</h2>
+<h3>CISA adds four exploited flaws to KEV (29 Dec)</h3>
+<p>GLPI (CVE-2020-15175), GLPI GenericObject plugin (CVE-2026-52728), CAREL boss supervisors (CVE-2026-149358) and Nu.Validator (CVE-2026-161211) added; federal deadline 1 January 2027.
+Sources: CISA (official) – https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog ; WeSearch Press (media) – https://wesearch.press/editorial/cisa-four-exploited-flaws-glpi-carel-nu-validator-january-1-2027-deadline/</p>
+<h3>CISA adds SonicWall SMA 1000 and Rocket Terminal Emulator flaws to KEV (28 Dec)</h3>
+<p>CVE-2026-152654 (SonicWall SMA 1000 management API auth bypass, fixed in 12.4.3-04052) and CVE-2026-155261 (Rocket Terminal Emulator; rotate stored mainframe credentials).
+Sources: CISA (official) – https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog ; Security Boulevard / Viakoo OT digest (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-29-2026/</p>
+<h3>Apache ActiveMQ pre-auth WebSocket RCE (CVE-2026-149118)</h3>
+<p>Unauthenticated code execution when a WS/WSS connector is reachable; fixed in 5.19.13 and 6.4.1. PoC reportedly public, no confirmed exploitation yet.
+Sources: Apache ActiveMQ advisory (official, vendor) – https://activemq.apache.org/security-advisories.data/CVE-2026-149118-announcement.txt ; The Hacker News (media) – https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</p>
+<h2>Utility sector and OT</h2>
+<h3>SUEZ water customer portals still down after cyberattack</h3>
+<p>Attack on 24 Dec; national portal, app and local services suspended, still unavailable on 29 Dec. SUEZ says water infrastructure unaffected. Media/company reporting only, no official authority statement yet.
+Sources: Midi Libre (media) – https://www.midilibre.fr/2026/12/28/cyberattaque-sur-suez-le-site-et-lapplication-dagatheo-qui-gere-leau-pour-lagglo-dagde-sont-suspendus-les-infrastructures-deau-restent-operationnelles-13723054.php ; FrenchBreaches (media) – https://frenchbreaches.com/blog/cyberattaque-suez-liste-villes-sites-eau-concernes ; Smart Water Magazine (media) – https://smartwatermagazine.com/news/newsroom/suez-suspends-its-french-water-customer-websites-after-a-cyberattack</p>
+<h3>Phoenix Contact hit by cyberattack</h3>
+<p>Attack on 26 Dec; signs of ransomware preparation and data theft; IT systems shut down, restrictions expected through the coming week. No confirmed product or customer impact.
+Sources: Phoenix Contact statement (company) – https://www.phoenixcontact.com/en-us/events-and-news/news/it-security-incident-at-phoenix-contact ; SecurityWeek (media) – https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/</p>
+<h3>Rockwell FactoryTalk Services Platform local privilege escalation (KLCERT-25-152)</h3>
+<p>Low-privileged user can reach SYSTEM on engineering workstations; no product fix; mitigate with Microsoft KB5063709 and AppLocker.
+Sources: Kaspersky ICS CERT (media/research) – https://ics-cert.kaspersky.com/advisories/2026/12/28/rockwell-automation-factorytalk-services-platform-privilege-escalation/</p>
+<h3>US DOE proposed rule on foreign-produced grid equipment</h3>
+<p>Risk-based review of certain bulk-power-system transactions (not a ban); 60-day comment period after Federal Register publication.
+Sources: US Department of Energy (official) – https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric ; McGuireWoods (media/legal) – https://www.mcguirewoods.com/client-resources/alerts/2026/12/doe-issues-proposed-regulations-in-response-to-bulk-power-executive-order-what-energy-companies-should-know/</p>
+<h3>Dutch water authority HHNK lost remote visibility of pumping stations</h3>
+<p>Breach on 10 Dec; hundreds of pumping stations and weirs not remotely visible for several days; restored by 14 Dec. Link to a .NET flaw is reported locally but not confirmed by HHNK.
+Sources: HHNK (official) – https://en.hhnk.nl/hhnk-onderzoekt-inbraak-in-digitale-systemen ; H2O (sector media) – https://h2owaternetwerk.nl/hollands-noorderkwartier-verloor-enkele-dagen-zicht-op-gemalen-en-stuwen-als-gevolg-van-cyberaanval/</p>
+<h2>Microsoft, Azure and supply chain</h2>
+<h3>Citrix Endpoint Management cloud breach: rotate all stored secrets</h3>
+<p>Attacker copied customer data including credentials, tokens, certificates and keys (incl. AD/Entra ID and LDAP bind accounts). Review activity since 24 Dec; on-prem XenMobile also being exploited.
+Sources: The Hacker News, citing Citrix's incident notice (media) – https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</p>
+<h3>Ansible Galaxy compromised, code targeted GitHub OAuth tokens</h3>
+<p>Malicious collections uploaded from 7 Dec; Galaxy offline. Revoke the Ansible Galaxy GitHub OAuth app, rotate Galaxy API tokens, verify collections against git tags.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</p>
+<h3>Poisoned packages: AdalFlow on PyPI and CryRaster on npm</h3>
+<p>Nine backdoored AdalFlow releases with an import-time stealer; CryRaster hides a Windows RAT across three npm packages.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html ; https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</p>
+<h3>AI platforms targeted: Mistral Vibe sandboxes and Google Gemini code theft</h3>
+<p>Mistral sandboxes (holding GitHub push tokens) accessed in early November; Google SEC filing says Gemini model code copied via an employee-credential vulnerability.
+Sources: Cloud Security Alliance CISO Daily Briefing (media/research) – https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-29/ ; CyberScoop (media) – https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach</p>
+<h3>Dynamics 365: unannounced critical security fixes (MC1599509)</h3>
+<p>Microsoft deployed critical fixes outside maintenance windows; Finance and Operations most affected; recommends retriable batch processing and resilient integrations.
+Sources: Microsoft 365 Message Center MC1599509 (official, via mirror) – https://mc.merill.net/message/MC1599509</p>
+<h2>Other news and regulation</h2>
+<h3>Halo2Shell: exploited no-login RCE in self-hosted HaloPSA</h3>
+<p>Fixed in 2.250.115 (stable) / 2.264.9 (beta); hunt for compromise after patching.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html ; Huntress (media/research) – https://www.huntress.com/blog/halo2shell-halopsa</p>
+<h3>Vodafone UK breach</h3>
+<p>Detected 22 Dec; bank details and partial card numbers of some customers may be exposed.
+Sources: Cloud Security Alliance briefing, citing BleepingComputer (media) – https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</p>
+<h3>UK Cyber Security and Resilience Bill nears Royal Assent</h3>
+<p>Brings MSPs into scope, critical-supplier designation, 24h/72h incident reporting, fines up to £17m or 4% of turnover.
+Sources: Clifford Chance (media/legal) – https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/12/the-uks-expanded-cyber-resilience-regime-takes-its-final-shape-are-you-ready.pdf</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Check for Citrix Endpoint Management use; rotate Entra ID/directory accounts it holds; review sign-ins since 24 Dec.</li>
+<li>Revoke the Ansible Galaxy GitHub OAuth app; review Ansible, PyPI and npm packages pulled since early December.</li>
+<li>Make Dynamics 365 integrations and batch jobs retry-safe.</li>
+<li>Patch ActiveMQ; find exposed CAREL, SonicWall SMA 1000 and HaloPSA systems; brief customer-facing teams on SUEZ and Phoenix Contact.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Tuesday 29 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-29</guid>
+   <pubDate>Tue, 29 Dec 2026 05:28:27 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-29.mp3" length="4708360" type="audio/mpeg"/>
+   <itunes:duration>00:13:04</itunes:duration>
+   <itunes:summary>Orlen and Tauron ransomware fallout in Poland, unannounced critical fixes in Dynamics 365 plus critical Microsoft cloud CVEs, and a Dutch water authority that lost sight of its pumping stations after a breach.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Tuesday 29 December 2026</h1>
+<p>Top 3: Orlen/Tauron ransomware fallout and Poland's 19 recommendations for state firms; Microsoft pushes unannounced critical fixes into Dynamics 365 plus critical Purview/Dataverse/Entra ID CVEs; Dutch water authority lost remote view of pumping stations after a breach.</p>
+<h2>Official advisories</h2>
+<h3>Norway: anonymous records requests about water infrastructure</h3>
+<p>At least 135 municipalities received identical anonymous requests for water-pipe maps and procurement details. The Justice Ministry (23 Dec) warned this mapping could expose vulnerabilities and asked municipalities to assess requests jointly.
+Sources: Norwegian Ministry of Justice and Public Security (official) – https://www.regjeringen.no/no/aktuelt/veiledning-om-kommunenes-handtering-av-innsynskrav/id3198512/ ; Norwegian Ministry of Health and Care Services (official) – https://www.regjeringen.no/no/aktuelt/innsynskrav-om-vannverk-i-flere-kommuner/id3197938/ ; NRK (media) – https://www.nrk.no/artikkel/kommune-stopper-innsyn-etter-anonyme-foresporsler-om-vannanlegg-1536524 ; Security Boulevard, Daily OT Security News 28 Dec (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-28-2026/</p>
+<h3>Beckhoff advisories 2026-002 and 2026-003</h3>
+<p>Remote brute-force of the Device Manager login on certain CX/IPC images (CVSS 9.8), plus three Microsoft component flaws in some Windows images. No known exploitation; change default admin passwords and restrict TCP 80/443.
+Sources: Beckhoff (official, vendor) – https://www.beckhoff.com/secinfo ; INCIBE-CERT (official) – https://www.incibe.es/node/725069</p>
+<h3>ABB Newron doGATE: confirmed incidents on internet-exposed gateways</h3>
+<p>ABB confirmed incidents at customer sites where doGATE building gateways were exposed to the internet; no CVE disclosed. Use VPN and segmentation; product is end of life on 31 Dec 2026.
+Sources: ABB cyber security notification (official, vendor) – https://library.e.abb.com/public/ce473c0a1dbd4a71a8642c0cd1be308b/9AKK108473A7454_en_pdf_A_cybersecurity_notification_doGATE.pdf</p>
+<h3>PaperCut NG/MF zero-days exploited</h3>
+<p>Multiple unpatched flaws in internet-facing PaperCut NG/MF servers are exploited in AI-generated multi-step attacks. Block internet access, hunt for unknown admin accounts and plugins, upgrade to 26.0.8 / 25.0.15.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</p>
+<h2>Utility sector and OT</h2>
+<h3>Orlen and Tauron (Poland): ransomware and possible customer data theft</h3>
+<p>Orlen's 17 Dec ransomware attack disrupted card payments at ~3,500 fuel stations and halted gas trading; Tauron is investigating possible theft of customer data. No official attribution.
+Sources: The Record (media) – https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions ; BleepingComputer (media) – https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/ ; Notes from Poland (media) – https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/</p>
+<h3>Poland: 19 digital resilience recommendations for state-owned companies</h3>
+<p>The Ministry of State Assets announced 19 recommendations on 21 Dec, to be rolled out via supervisory boards; details not yet published.
+Sources: Let's Data Science (media, summary of other outlets) – https://letsdatascience.com/news/poland-issues-19-cybersecurity-recommendations-to-state-firm-8a174d24</p>
+<h3>Dutch water authority HHNK lost remote view of pumping stations</h3>
+<p>After a breach on 10 Dec, HHNK isolated servers and lost remote visibility of hundreds of pumping stations and weirs for several days; restored by 14 Dec. Reported .NET Framework entry point not officially confirmed.
+Sources: HHNK (official) – https://en.hhnk.nl/hhnk-onderzoekt-inbraak-in-digitale-systemen ; Noordhollands Dagblad (media) – https://www.noordhollandsdagblad.nl/regio/alkmaar/waterschap-kroop-door-oog-van-de-naald-tijdens-microsoft-hack-honderden-gemalen-tijdelijk-digitaal-onbereikbaar/166454165.html ; H2O Waternetwerk (media) – https://h2owaternetwerk.nl/hollands-noorderkwartier-verloor-enkele-dagen-zicht-op-gemalen-en-stuwen-als-gevolg-van-cyberaanval/</p>
+<p>No new public alerts found from WaterISAC, E-ISAC or EE-ISAC; check member portals.</p>
+<h2>Microsoft Azure and supply chain</h2>
+<h3>Dynamics 365: critical fixes outside maintenance windows (MC1599509)</h3>
+<p>Microsoft applied critical security fixes to Dynamics 365 apps without advance notice, causing some interruptions, and will continue to do so. Enable retriable batch processing; make integrations resilient to restarts.
+Sources: Microsoft 365 Message Center MC1599509 (official, via merill.net) – https://mc.merill.net/message/MC1599509</p>
+<h3>Critical Microsoft cloud CVEs: Purview, Dataverse, Entra ID, Copilot</h3>
+<p>CVE-2026-125148 (Purview, 9.8), CVE-2026-122186 (Dataverse, 9.3), CVE-2026-109489 (Entra ID, 8.1) and Copilot prompt-injection leaks; mostly fixed server-side, no exploitation reported. CERT-Bund WID-SEC-2026-5401 also lists Dynamics 365.
+Sources: Born City (media, citing CERT-Bund) – https://borncity.com/news/microsoft-cloud-sieben-kritische-schwachstellen-in-entra-dataverse-und-purview/</p>
+<h3>Pipeline compromises: eCash web wallet and Paribu</h3>
+<p>eCash says a malicious web wallet was published via compromised deployment infrastructure (27 Dec); Paribu's theft reportedly involved a stolen GitHub session cookie. Media digest only, not officially confirmed.
+Sources: Cybersecurity Digest 28 December (media, newsletter) – https://augustcool.substack.com/p/cybersecurity-digest-28-december</p>
+<h2>Other news and regulation</h2>
+<h3>Vodafone UK breach</h3>
+<p>Unauthorised access discovered 22 Dec affected fewer than 25,000 UK customers; may include contact details, partial card data, bank account numbers and sort codes. ICO notified.
+Sources: BleepingComputer (media) – https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers</p>
+<h3>Belgium: French Community government IT incident; other public-sector incidents</h3>
+<p>An incident on 27 Dec reportedly degraded several IT systems (not officially confirmed). Earlier this month: SPF Finances and ISSeP incidents.
+Sources: Cybersecurity Digest 28 December (media) – https://augustcool.substack.com/p/cybersecurity-digest-28-december ; DH (media) – https://www.dhnet.be/dernieres-depeches/2026/12/18/le-spf-finances-victime-dune-cyberattaque-4CS2XXQYIZBDXKBHJHK2QMAY6E/ ; DH (media) – https://www.dhnet.be/dernieres-depeches/2026/12/19/lissep-victime-dune-cyberattaque-574GJWAVIVBGPGKRZHSS4GDVOQ/</p>
+<h3>Holiday wave of attacks on banks and payment firms</h3>
+<p>Reported incidents at Bank of Cyprus, Maybank Singapore and Indian banks; partly linked to AI-assisted tooling (citing the Financial Times). Not independently verified.
+Sources: Cybersecurity Digest 28 December (media) – https://augustcool.substack.com/p/cybersecurity-digest-28-december</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Test Dynamics 365 integrations and batch jobs against unannounced platform restarts; enable retriable batch processing.</li>
+<li>Check Message Center / Microsoft for tenant-side actions on the Purview, Dataverse and Entra ID CVEs; review privileged Entra roles.</li>
+<li>Ensure no PaperCut servers, building gateways or industrial device web interfaces are internet-exposed.</li>
+<li>Prepare a short statement for European energy customers on remote access, update process and data protection.</li>
+<li>Add a "three days cut off for containment" scenario to your next tabletop exercise.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Monday 28 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-28</guid>
+   <pubDate>Mon, 28 Dec 2026 05:35:18 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-28.mp3" length="4651150" type="audio/mpeg"/>
+   <itunes:duration>00:12:55</itunes:duration>
+   <itunes:summary>Suez and TotalEnergies Belgium customer portals hit over Christmas; Adoptium signing-key leak and Debian anacron backdoor; PaperCut zero-days exploited, fix due tonight.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Monday 28 December 2026</h1>
+<p>Covers Friday morning to Monday morning. Top 3: Christmas attacks on utility customer portals (Suez water in France, TotalEnergies Power &amp; Gas Belgium); supply-chain incidents at Eclipse Adoptium (Temurin) and in Debian's anacron; PaperCut NG/MF zero-days exploited, fix due around midnight tonight (Brussels time).</p>
+<h2>Official advisories</h2>
+<h3>PaperCut NG/MF zero-days exploited; fix due 29 December</h3>
+<p>Internet-facing PaperCut NG/MF servers are being attacked through unpatched flaws. Versions 26.0.8 and 25.0.15 are scheduled for Tuesday 29 December (CSA: 23:00 UTC on 28 December); no backport for v24 or older. Take exposed servers offline until patched. The "AI-generated" label comes from the vendor and has not been independently confirmed.
+Sources: PaperCut advance notice (official, vendor) – https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/ ; The Hacker News (media) – https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html ; Cloud Security Alliance CISO Daily Briefing (media) – https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261226/</p>
+<h3>Linux "Dirty Wrap" (CVE-2026-145930) actively exploited</h3>
+<p>Local privilege escalation in kernel TLS (CVSS 7.8), not remote code execution. CERT Polska reports active exploitation and recommends prompt kernel updates (cloud VMs, Kubernetes nodes, build agents).
+Sources: CERT Polska (official) – https://moje.cert.pl/komunikaty/2026/244/aktywnie-wykorzystywana-podatnosc-dirty-wrap-w-systemach-linux/ ; Security Boulevard, Daily OT Security News 27 Dec (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-27-2026/</p>
+<h3>Dutch NCSC: incidents rising, holiday checklist</h3>
+<p>NCSC-NL sees a rising trend, partly driven by AI tooling such as ARTEX. Advice: on-call and supplier contacts, tested offline backups, alerts not left until January, no patch delays, remove leavers' accounts, limit VPN/RDP.
+Sources: NCSC-NL via Dutch IT Channel (media, citing official) – https://www.dutchitchannel.nl/news/768284/ncsc-ziet-aantal-cyberincidenten-in-nederland-stijgen</p>
+<h3>CISA KEV</h3>
+<p>No new KEV additions found in this run since the four added on 23 December (Quantum CatDV, Movable Type; federal deadline 26 December).
+Sources: CISA alert (official) – https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</p>
+<h2>Utility sector and OT</h2>
+<h3>Suez: French water customer portals suspended after cyberattack</h3>
+<p>The national "Tout sur mon eau" portal has been down since 24 December; 24 of 30 local water-service sites checked showed a security notice (Calais, Dunkirk, Orléans, Dijon, Toulouse, Grand Avignon and others). No confirmed data theft or impact on drinking water; origin and scope unknown.
+Sources: Le Monde Informatique (media) – https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies ; Mallory summary citing CyberVeille (media) – https://mallory.ai/stories/01a2ac3b-09b4-7a4c-8190-adaa291394d0</p>
+<h3>TotalEnergies Power &amp; Gas Belgium: unauthorised access to customer area</h3>
+<p>Discovered 23 December; portal and app shut down. Names, e-mail addresses and customer references may be exposed; 450,000+ Belgian customers. Proximus separately reported a contained incident. Both warn of targeted phishing. Not yet officially confirmed by CCB in what this run found.
+Sources: The Brussels Times (media) – https://www.brusselstimes.com/2463551/proximus-and-totalenergies-warn-customers-to-watch-out-for-phishing-after-cyber-incidents ; La Libre (media) – https://www.lalibre.be/dernieres-depeches/2026/12/24/totalenergies-egalement-touche-par-un-incident-informatique-UA7H3DHAH5BUXEMZ6NLH4NR5QY/ ; Le Monde Informatique (media) – https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies</p>
+<h3>Belgium: record pace of incidents</h3>
+<p>The CCB's director-general told VRT the country has never seen so many attacks in such a short period.
+Sources: Brussels Signal, citing VRT and CCB (media) – https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/</p>
+<h3>OT: PHP2Shell / Java4Shell in embedded software; Pentagon cyber strategy</h3>
+<p>SGS flags two runtime flaw families that can sit inside OT products (Siemens lists affected products, some unfixed). The Pentagon's 2026 cyber strategy (24 December) names OT/ICS as specialist areas, without new civilian obligations. No new public items from WaterISAC, E-ISAC or EE-ISAC surfaced.
+Sources: Security Boulevard, Daily OT Security News 27 Dec (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-27-2026/ ; Siemens SSA-166980 (official, vendor) – https://cert-portal.siemens.com/productcert/html/ssa-166980.html</p>
+<h2>Microsoft, Azure and supply chain</h2>
+<h3>Eclipse Adoptium: leaked signing key used to alter Temurin 17 listing</h3>
+<p>CI secrets printed as decimal numbers slipped past GitHub Actions log masking; a bot account briefly pointed the Temurin 17 Linux download at an outside host, signed with the leaked key. Exposed: signing key, Artifactory, Docker Hub, Jenkins, Slack, Codecov tokens; one workflow had Contributor rights on the project's Azure subscription. Download API offline (affects setup-java). Verify JDK 17 downloads from 24 Dec, hunt for *.dnslog.cn, enable setup-java signature verification.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</p>
+<h3>Year-old backdoor in Debian's anacron (CVE-2026-159651)</h3>
+<p>Added December 2025, lets a local user run a specific payload as root. Affects anacron 2.3-46 to 2.3-53 (Debian testing/unstable, Kali rolling, Ubuntu 26.10); Debian 12/13 and Ubuntu LTS not affected. Fixed in 2.3-53.1 and 2.3-50ubuntu1.1 (beware naive version checks).
+Sources: oss-security disclosure (official, project) – https://www.openwall.com/lists/oss-security/2026/12/24/12 ; The Hacker News (media) – https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html ; Cloud Security Alliance (media) – https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261226/</p>
+<h3>Ivanti cloud ITSM still offline (follow-up)</h3>
+<p>No restoration date as of 24 December; Microsoft links abuse of stored integration credentials against Microsoft 365 tenants to Storm-3429. Treat stored credentials as compromised.
+Sources: Microsoft Security blog (official) – https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/ ; Cloud Security Alliance (media) – https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261226/</p>
+<h3>Vim: opening a crafted file can run commands</h3>
+<p>Bypasses strict modeline checks in terminal Vim; fixed in 9.2.1608.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</p>
+<h2>Other news and regulation</h2>
+<h3>UK Cyber Security and Resilience Bill: Royal Assent imminent</h3>
+<p>More technology providers and critical suppliers in scope, stronger incident reporting, new government intervention powers, fines up to 4% of worldwide turnover. Commencement dates not yet set.
+Sources: Clifford Chance briefing, 23 Dec (media/legal) – https://www.cliffordchance.com/briefings/2026/12/the-uks-expanded-cyber-resilience-regime-takes-its-final-shape-are-you-ready.html</p>
+<h3>France: Christmas wave via third-party providers</h3>
+<p>Interior Ministry mobile-management system (under 20 of 15,000 accounts; DGSI investigating); ~2.7 million traffic-fine records leaked from an ANTAI provider.
+Sources: Le Monde Informatique (media) – https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies</p>
+<h3>INTERPOL HAECHI-VII; Coinbase deposit bug</h3>
+<p>5,760 suspects identified and ~$142 million seized; Coinbase lost some corporate funds through a deposit-processing bug, customer funds unaffected.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html ; The Hacker News (media) – https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Find internet-facing PaperCut servers (own and suppliers'); take offline, patch Tuesday.</li>
+<li>Warn service desk and customer-facing teams about phishing using real utility-customer data; check holiday monitoring of customer portals and their providers.</li>
+<li>CI/CD: hunt for secrets in logs in any encoding, trim cloud roles of pipeline identities, verify runtime signatures.</li>
+<li>Patch Linux kernels for Dirty Wrap; check anacron on non-LTS images.</li>
+<li>Apply the NCSC-NL holiday checklist.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Friday 25 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-25</guid>
+   <pubDate>Fri, 25 Dec 2026 05:39:47 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-25.mp3" length="4251887" type="audio/mpeg"/>
+   <itunes:duration>00:11:48</itunes:duration>
+   <itunes:summary>Unpatched Windows SMB signing flaw, exploited Trellix HX flaws confirmed by NCSC-NL, and a cyberattack on Poland&#x27;s grid operator PSE.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Friday 25 December 2026</h1>
+<p>A shorter holiday edition. Top stories: an unpatched Windows SMB signing flaw, exploited Trellix HX flaws confirmed by NCSC-NL, and a cyberattack on Poland's grid operator PSE.</p>
+<h2>Official advisories</h2>
+<h3>Trellix HX: three critical flaws exploited</h3>
+<p>NCSC-NL says CVE-2026-13403 (CVSS 10.0), CVE-2026-107101 and CVE-2026-107105 in Trellix HX consoles are being exploited; all three are in the EU KEV catalogue. Patch (including HX-DMZ HF1), restrict management access, hunt for IOCs.
+Sources: NCSC-NL advisory NCSC-2026-0568 (official) – https://advisories.ncsc.nl/2026/ncsc-2026-0568.html ; The Hacker News (media) – https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</p>
+<h3>CISA adds four flaws to KEV (Quantum CatDV, Movable Type)</h3>
+<p>Two Quantum CatDV zero-days (one allows unauthenticated admin account creation) and two Movable Type flaws, including unauthenticated command injection. Federal deadline: 26 December.
+Sources: CISA KEV (official), reported by The Hacker News (media) – https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</p>
+<h3>CERT-EU and ENISA: elevated holiday threat</h3>
+<p>CERT-EU expects AI-run attacks to keep rising over the holidays, recommends patching internet-facing systems within a day, and expects more supplier attacks. ENISA, the CSIRTs Network and Europol warned of rising threat activity across the EU.
+Sources: CERT-EU via Ara (media) – https://en.ara.cat/economy/brussels-warns-of-cyberattacks-with-ai-this-christmas_1_5946780.html ; ENISA joint statement (official) – https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union ; Cloud Security Alliance CISO Daily Briefing (media) – https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261224/</p>
+<h2>Utility sector and OT</h2>
+<h3>Poland's grid operator PSE hit by cyberattack</h3>
+<p>PSE took its corporate website offline after an attack; grid management and market data systems were not affected. Follows attacks on Orlen and Tauron. No official attribution.
+Sources: Anadolu Agency (media) – https://aa.com.tr/en/europe/polish-power-grid-operator-hit-by-cyberattack/4167034 ; Security Boulevard Daily OT Security News (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-24-2026/</p>
+<h3>Dragos: asset knowledge shaped OT incident outcomes</h3>
+<p>A review of nine OT incidents found that knowing devices, vendors and integrators shaped the outcome in most cases.
+Sources: Dragos (sector/vendor research), via Security Boulevard (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-24-2026/</p>
+<h3>Sector ISACs</h3>
+<p>No new public items from WaterISAC, E-ISAC or EE-ISAC in the last 24 hours.
+Sources: WaterISAC (sector) – https://www.waterisac.org</p>
+<h2>Microsoft Azure and supply chain</h2>
+<h3>Unpatched SMB signing flaw in Windows 11 and Windows Server</h3>
+<p>CVE-2026-126983 (ADV260003) lets attackers forge AES-GMAC-signed SMB traffic. Not exploited; no patch date. Mitigations: require SMB encryption, remove AES-GMAC from signing order, or disable SMB Multichannel (mind RDMA caveats); restrict port 445.
+Sources: Microsoft Security Response Center (official) – https://msrc.microsoft.com/update-guide/vulnerability/ADV260003 ; The Hacker News (media) – https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</p>
+<h3>Demon Cookies: AitM phishing kit bypasses MFA on Microsoft 365</h3>
+<p>Fake Adobe Sign lure with a browser-generated "verification" code leads to a Microsoft 365 lookalike page that steals sessions. Vendor research reported in media.
+Sources: The Hacker News, citing ZeroBEC (media) – https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</p>
+<h3>Redis: stolen credentials used after breach</h3>
+<p>Attacker entered via a test-results service, then used stolen GitHub tokens to plant malicious workflows. Published software not modified. Replace the packages.redis.io signing key; enable MFA/SSO on Redis Cloud.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</p>
+<h3>AI agents attacking defence suppliers and Artifactory servers (largely unverified)</h3>
+<p>Hunt.io recovered attacker servers showing AI agents running most of a recon-and-exploit loop; operator claims admin on 138 of 320 Artifactory servers.
+Sources: Cloud Security Alliance briefing citing Hunt.io and The Record (media) – https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261224/</p>
+<h2>Other news and regulation</h2>
+<h3>PaperCut NG/MF zero-days exploited</h3>
+<p>Fixes due 28 December (26.0.8 and 25.0.15). Block internet access to servers until then.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</p>
+<h3>MongoDB Ops Manager and Hugging Face</h3>
+<p>CVE-2026-155101 allows unauthenticated admin password resets (fixed in 8.0.29 and 9.0.3). JFrog found 40+ Hugging Face repos used to test attacks on AI infrastructure.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html ; https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Assess SMB signing exposure and apply Microsoft's workaround where it matters most.</li>
+<li>Ensure holiday on-call staff can patch internet-facing systems within a day; check for Trellix HX, PaperCut, Movable Type and MongoDB Ops Manager.</li>
+<li>Rotate GitHub tokens, limit workflow permissions, alert on workflow changes.</li>
+<li>Prepare a short resilience statement for European energy customers; confirm Entra policies resist session-stealing phishing.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Thursday 24 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-24</guid>
+   <pubDate>Thu, 24 Dec 2026 05:33:35 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-24.mp3" length="4641593" type="audio/mpeg"/>
+   <itunes:duration>00:12:53</itunes:duration>
+   <itunes:summary>Stolen Entra app secrets from Click and Ivanti integrations abused; CISA adds exploited ServiceNow zero-day to KEV; US DOE deadline for foreign grid-equipment rules.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Thursday 24 December 2026</h1>
+<p>Top 3: stolen Entra ID app secrets from Click (ClickDimensions) and Ivanti cloud ITSM integrations are being abused; CISA adds an exploited ServiceNow sandbox escape to KEV (federal deadline 25 Dec); US DOE deadline today for rules on foreign-made grid equipment.</p>
+<h2>Official advisories</h2>
+<h3>ServiceNow AI Platform zero-day (CVE-2026-138442) and Apple flaw added to KEV</h3>
+<p>Critical (CVSS 9.3) unauthenticated sandbox escape leading to code execution; limited exploitation before the fix. Hosted instances patched by ServiceNow; self-hosted need the Zurich, Australia or Brazil updates. Apple CVE-2026-145459 added in the same action.
+Sources: CISA KEV catalogue (official) – https://www.cisa.gov/known-exploited-vulnerabilities-catalog ; SecurityWeek (media) – https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/</p>
+<h3>Four more exploited flaws added to KEV (23 Dec)</h3>
+<p>Quantum CatDV Server (CVE-2026-156442, CVE-2026-156441) and Movable Type (CVE-2026-125615, CVE-2026-144980). Federal deadline 26 Dec.
+Sources: CISA alert (official) – https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog ; IPCrime (media) – https://www.ipcrime.com/2026/12/23/cisa-kev-2026-12-23-4-exploited-vulnerabilities/</p>
+<h3>Node.js V8 JSON.parse flaw (CVE-2026-143945)</h3>
+<p>Critical use-after-free in Node.js 26 before 26.15.1; RCE only under narrow conditions, but public PoC can crash processes. No exploitation seen. Upgrade, restart, rebuild containers.
+Sources: Microsoft Security blog (official) – https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/ ; Node.js project (official) – https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability</p>
+<h2>Utility sector and OT</h2>
+<p>No new public items from the sector ISACs surfaced in this run.</p>
+<h3>US DOE deadline for foreign grid-equipment rules (24 Dec)</h3>
+<p>DOE must publish rules implementing an August executive order restricting foreign-made equipment and software on the bulk power system; 13 industry groups ask for transition periods.
+Sources: Security Boulevard daily OT roundup (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-23-2026/ ; Utility Dive (media) – https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/</p>
+<h3>EPA never set up water cybersecurity grants</h3>
+<p>EPA OIG: only $11.75M of $500M authorised was funded. New Hampshire drafting state water cyber rules (comments until 31 Dec).
+Sources: Security Boulevard (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-23-2026/ ; Smart Cities Dive (media) – https://www.smartcitiesdive.com/news/iija-earmarked-500m-water-cybersecurity-just-115m-funded-epa/886576/</p>
+<h3>Osaki Electric ransomware via VPN without MFA; LG attacks probe; Japan JC-STAR</h3>
+<p>Osaki: entry via a VPN account without MFA; OT network and meters unaffected. South Korea opens joint probe into LG attacks (unattributed). Japan requires JC-STAR certification for grid-connected equipment from April 2027.
+Sources: Security Boulevard (media) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-23-2026/ ; Dark Reading (media) – https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses</p>
+<h2>Microsoft Azure and supply chain</h2>
+<h3>Click (ClickDimensions) offline after Entra ID app-secret abuse</h3>
+<p>Attackers abused Dynamics 365 customers' Entra app secrets for Click; Huntress saw activity in 18 tenants from 18 Dec. Delete Click secrets, don't recreate until authorised, review service-principal sign-ins. No Microsoft statement found; scope unconfirmed.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html ; Windows Forum (media) – https://windowsforum.com/news/clickdimensions-goes-offline-amid-entra-id-secret-abuse-customers-urged-to-delete-credentials.457990/</p>
+<h3>Storm-3429: Ivanti cloud ITSM credentials used against Entra tenants</h3>
+<p>Valid Ivanti app secrets used for Graph reconnaissance, mailbox searches, persistence, and theft of storage keys and AKS credentials. Ivanti cloud ITSM suspended since ~17 Dec.
+Sources: Microsoft Security blog (official) – https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/ ; TechTarget (media) – https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/ ; The Hacker News (media) – https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</p>
+<h3>Malicious PyMilvus 3.0.6 on PyPI</h3>
+<p>Credential stealer pushed via the release pipeline, live ~30 minutes.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</p>
+<h3>Demon Cookies phishing kit bypasses MFA for Microsoft 365</h3>
+<p>Adobe Sign lure; steals session cookies.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</p>
+<h2>Other news and regulation</h2>
+<h3>ShinyHunters indictment unsealed</h3>
+<p>Two alleged France-based members charged over 60+ company breaches and BreachForums.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</p>
+<h3>Dutch police: "2026, year of the hack"</h3>
+<p>Police can no longer investigate every attack; 500+ breach notifications in one week.
+Sources: DutchNews (media) – https://www.dutchnews.nl/2026/12/2026-year-of-the-hack-police-say-they-can-no-longer-keep-up/</p>
+<h3>USPS contains suspicious activity; data theft claim unconfirmed</h3>
+<p>Sources: BleepingComputer (media) – https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/ ; The Record (media) – https://therecord.media/usps-contained-cyberattack-after-suspicious-activity</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Inventory third-party Entra app registrations with client secrets; remove Click/Ivanti secrets; look for new secrets/certs since 17 Dec.</li>
+<li>Review service-principal sign-ins and Graph activity (mail search, enumeration, storage keys, AKS).</li>
+<li>Remove standing System Administrator rights from integration users; prefer certificates or managed identities.</li>
+<li>Check pipelines for PyMilvus 3.0.6; Node.js 26 to 26.15.1+, rebuild containers.</li>
+<li>Name an on-call owner over the holidays who can revoke secrets and read logs.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Wednesday 23 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-23</guid>
+   <pubDate>Wed, 23 Dec 2026 05:38:33 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-23.mp3" length="6154059" type="audio/mpeg"/>
+   <itunes:duration>00:12:49</itunes:duration>
+   <itunes:summary>Dicker Data CSP breach via Temporary Access Passes linked to the ClickDimensions app-secret abuse, Microsoft ties Ivanti cloud ITSM credential abuse to Storm-3429, and CISA adds exploited ServiceNow and iOS flaws to KEV.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Wednesday 23 December 2026</h1>
+<p><strong>Top 3:</strong> Dicker Data CSP breach via Temporary Access Passes, sharing infrastructure with the ClickDimensions app-secret abuse · Microsoft ties Ivanti cloud ITSM credential abuse to Storm-3429; all shared credentials treated as compromised · CISA adds exploited ServiceNow AI Platform and Apple iOS flaws to KEV (due 25 December).</p>
+<h2>Official advisories</h2>
+<h3>CISA KEV: ServiceNow AI Platform and Apple iOS</h3>
+<p>CVE-2026-138442 (ServiceNow sandbox escape, CVSS 9.3, limited exploitation, hosted instances patched; see KB3241765) and CVE-2026-145459 (iOS/iPadOS MobileBackup SQL injection) added on 22 December, federal due date 25 December.
+Sources: CISA KEV (official) – https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog · IP Crime (media) – https://www.ipcrime.com/2026/12/22/cisa-kev-2026-12-22-2-exploited-vulnerabilities · The Hacker News (media) – https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</p>
+<h3>Microsoft: unannounced critical fixes for Dynamics 365 (MC1599509)</h3>
+<p>Critical security fixes were deployed outside maintenance windows without notice, causing interruptions, mainly in Finance and Operations. No action required; enable retriable batch processing and resilient integrations.
+Sources: Microsoft 365 Message Center via mc.merill.net (official) – https://mc.merill.net/message/MC1599509</p>
+<h3>Belgium: FOD Financiën data theft</h3>
+<p>Personal data on about 600,000 people stolen; CCB, data protection authority and police notified. Expect targeted tax-themed scams.
+Sources: Dutch IT Channel (media) – https://www.dutchitchannel.nl/news/767910/belgische-fod-financiën-getroffen-door-cyberaanval</p>
+<h3>Swiss NCSC: surge in attacks on critical infrastructure</h3>
+<p>101 reported attacks in the first two weeks of December (82 in November, 47 in October), linked in part to open-source agentic offensive frameworks such as Artex. Advice: "better down than pwned".
+Sources: The Record (media, citing Swiss NCSC) – https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure</p>
+<h2>Utility sector and OT</h2>
+<h3>Correction: Glens Falls wastewater emergency was not a cyberattack</h3>
+<p>Early reports blamed a cyber incident; WNYT corrected this: a 40-year-old transformer failed. No untreated sewage reached the Hudson.
+Sources: WNYT (media) – https://wnyt.com/top-stories/glens-falls-wastewater-emergency-tied-to-40-year-old-transformer/ · Security Boulevard (media, original report) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-22-2026/</p>
+<h3>US: WRDA 2026 water cyber provisions and SAFE GRID Act</h3>
+<p>WRDA 2026 passed both chambers: renews a $180M four-year resilience grant programme and creates an EPA programme to help utilities join WaterISAC. SAFE GRID Act would have DOE issue guidance on AI security tools in electric utilities. Kaspersky Q3 ICS report: threats blocked on 19.17% of ICS computers.
+Sources: Security Boulevard (media, citing AMWA, Rep. Fedorchak and Kaspersky) – https://securityboulevard.com/2026/12/daily-ot-security-news-december-22-2026/</p>
+<p>No new public alerts found from WaterISAC, E-ISAC or EE-ISAC in the last 24 hours.</p>
+<h2>Microsoft Azure and supply chain</h2>
+<h3>Dicker Data: Microsoft CSP environments breached</h3>
+<p>Stolen credentials plus Temporary Access Pass abuse bypassed MFA; delegated admin access used to create admins and reset passwords in 62 tenants of 53 partners (several accessed). IoCs: IP ranges 38.179.74.0/24, 149.126.93.0/24, 154.64.155.0/24; Azure CLI app ID; accounts starting zz/zed/gdapops.
+Sources: BleepingComputer (media, citing Dicker Data) – https://bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data</p>
+<h3>ClickDimensions (Click) still offline after app-secret abuse</h3>
+<p>Huntress saw stolen app secrets used to get Dataverse tokens in 18 tenants; same IP ranges as Dicker Data. Remove the Click app registration's client secret in Entra ID until told otherwise.
+Sources: The Hacker News (media, citing Huntress and Click) – https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</p>
+<h3>Microsoft: Storm-3429 behind Ivanti credential abuse</h3>
+<p>Agentic framework used stolen app credentials against Microsoft Graph since 19 December. Ivanti: all credentials shared with cloud ITSM should be considered compromised; no zero-day.
+Sources: The Hacker News (media, citing Microsoft and Ivanti) – https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</p>
+<h3>Demon Cookies AitM phishing kit for Microsoft 365</h3>
+<p>Fake Adobe Sign lure; takes over accounts despite MFA. Tell: a browser-generated nine-digit "verification" code.
+Sources: The Hacker News (media, citing ZeroBEC) – https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</p>
+<h3>PyMilvus 3.0.6 malicious on PyPI</h3>
+<p>Stealer committed via automation account and shipped through the project's Trusted Publishing release workflow; pin to 3.0.5 and rotate secrets.
+Sources: The Hacker News (media, citing SafeDep) – https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</p>
+<h3>W3C breached via Nu HTML Checker flaw</h3>
+<p>CVSS 9.8 command execution; upgrade self-hosted checkers to 26.12.22.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</p>
+<h2>Other news and regulation</h2>
+<h3>ShinyHunters indictment unsealed</h3>
+<p>Two French alleged members charged over breaches at 60+ companies.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</p>
+<h3>Trend Micro breached via NemesIIS (CVE-2026-142748)</h3>
+<p>Partner portal data stolen through the critical Microsoft flaw; several groups exploiting it.
+Sources: The Record (media) – https://therecord.media/trend-micro-nemesiis-breach</p>
+<h3>New AI models with stronger offensive cyber capabilities</h3>
+<p>Sources: The Hacker News (media) – https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Hunt Entra tenants for the shared IoCs (three IP ranges, Azure CLI sign-ins, python-requests user agents, zz/zed/gdapops accounts).</li>
+<li>Review third parties with standing access (GDAP, partner apps, app registrations with secrets); rotate anything shared with Ivanti cloud ITSM or Click.</li>
+<li>Restrict Temporary Access Pass issuance and alert on every new TAP.</li>
+<li>Patch ServiceNow and iOS for the new KEV entries; confirm December Microsoft updates on internet-facing servers.</li>
+<li>Make Dynamics 365 integrations and batch jobs retry-safe; warn staff about tax-themed phishing in Belgium.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Tuesday 22 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-22</guid>
+   <pubDate>Tue, 22 Dec 2026 05:31:34 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-22.mp3" length="4360974" type="audio/mpeg"/>
+   <itunes:duration>00:12:06</itunes:duration>
+   <itunes:summary>Entra app-secret abuse via Ivanti cloud ITSM and ClickDimensions, eight exploited Mitel flaws added to CISA KEV, and CI pipelines running code from unmerged pull requests.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Tuesday 22 December 2026</h1>
+<p><strong>Top 3:</strong> app-secret abuse in Entra ID via Ivanti cloud ITSM and ClickDimensions · CISA adds eight exploited Mitel flaws and two Acronis flaws to KEV · CI pipelines ran attacker code from unmerged pull requests.</p>
+<h2>Official advisories</h2>
+<h3>CISA adds eight exploited Mitel MiCollab / MiVoice flaws to KEV</h3>
+<p>All eight flaws are exploited. Fixed in MiCollab 10.3 HF1 and MiVB SVI R2.1.0.9-6; federal deadline 21 December plus forensic triage.
+Sources: SecurityWeek (media) – https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/ · CISA KEV (official) – https://www.cisa.gov/known-exploited-vulnerabilities-catalog</p>
+<h3>Two Acronis cPanel/WHM backup plugin flaws exploited</h3>
+<p>CISA added two privilege-escalation flaws to KEV after limited, targeted attacks; fixed in 1.9.3 HF5.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html · SecurityWeek (media) – https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/</p>
+<h3>CISA: 11 ICS advisories, 34 CVEs (17–18 December)</h3>
+<p>Four CVSS 10.0 flaws, including relay control and unsigned firmware in Tycon TPDIN-SC48-20 V3 (fixed in 3.2.0) and an unpatched Netis router flaw; none known to be exploited.
+Sources: SecurityOnline (media, summarising CISA) – https://securityonline.info/cisa-ics-advisories-december-2026-34-flaws/ · CISA ICS advisories (official) – https://www.cisa.gov/news-events/cybersecurity-advisories</p>
+<h2>Utility sector and OT</h2>
+<h3>Russian sentenced for ICS/SCADA hacking with Sector16</h3>
+<p>Eight years and four months for attacks on oil and gas and grid systems in the US, Europe and Ukraine (2025).
+Sources: SecurityWeek, citing US DOJ (media) – https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/</p>
+<h3>TurnTag: tenth known ICS-specific malware</h3>
+<p>Recap: a simple Python tool altered tags on 2,000+ exposed Rockwell PLCs in 24 countries; 100+ US water utilities affected.
+Sources: BleepingComputer (media) – https://bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities · Dragos (vendor research) – https://www.dragos.com/blog/turntag-ics-malware-struvite · SecurityWeek (media) – https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/</p>
+<h3>Norway: Azure API Management Classic flaw (follow-up)</h3>
+<p>NSM keeps the risk level high after Equinor and Skagerak Energi were targeted; rotate any secret ever stored in APIM at its issuer.
+Sources: The Record (media) – https://therecord.media/norway-microsoft-cyberattack-equinor · CSO Online (media) – https://www.csoonline.com/article/4252513/attackers-exploited-an-azure-api-management-flaw-to-steal-secrets-microsoft-warns.html</p>
+<p>No new public alerts found from WaterISAC, E-ISAC or EE-ISAC in the last 24 hours.</p>
+<h2>Microsoft Azure and supply chain</h2>
+<h3>Ivanti suspends cloud ITSM; Microsoft names Storm-3429</h3>
+<p>Stolen Ivanti integration credentials were used against Microsoft Graph to search mailboxes and persist; automated, AI-assisted tooling. Review service principal sign-ins, look for added credentials, rotate secrets.
+Sources: The Hacker News (media, citing Ivanti and Microsoft Threat Intelligence) – https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html · https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html · Cyber Security News (media) – https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident</p>
+<h3>ClickDimensions (Click) offline after app-secret abuse in 18 tenants</h3>
+<p>Abused secrets yielded tokens for Dataverse, Azure Resource Manager and Graph. Online customers: delete the Click app client secret in Entra ID; on-prem: change the service account password. Vendor and Huntress only so far; no government advisory.
+Sources: The Hacker News (media, citing Huntress and Click) – https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</p>
+<h3>Unmerged pull requests ran code in CI of Gemini CLI, tRPC, Supabase and others</h3>
+<p>Chained workflow_run jobs, preview builds and install scripts ran fork code; rotate exposed secrets, enable fork protection, gate privileged jobs.
+Sources: The Hacker News (media, citing SafeDep, StepSecurity, OX Security) – https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</p>
+<h3>Fake AI agent skills and fake-job lures against developers</h3>
+<p>JFrog found ~5,000 fake skills on skills.sh spreading a Windows infostealer; FBI exposed TraderTraitor's fake firm luring DevOps staff with code tests.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html · https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html · SecurityWeek (media) – https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/</p>
+<h2>Other news and regulation</h2>
+<h3>Apple patches exploited iPhone zero-day</h3>
+<p>MobileBackup flaw possibly used in targeted attacks; update managed devices.
+Sources: The Hacker News (media) – https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</p>
+<h3>Azure Storage outage caused by Microsoft security scan</h3>
+<p>An internal scan triggered a dormant host-agent bug across several regions.
+Sources: SecurityWeek (media) – https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/</p>
+<h3>Regulation</h3>
+<p>No major new steps in the last day on NIS2, CRA, the UK Cyber Security and Resilience Bill or CIRCIA.</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Inventory third-party app registrations with client secrets; hunt for recently added credentials and odd service principal sign-ins (Ivanti, Click).</li>
+<li>Where Click/ClickDimensions is used with Dynamics, follow vendor guidance now and lock down the app owner account.</li>
+<li>Move integrations from long-lived secrets to certificates, managed identities or workload identity federation.</li>
+<li>Ensure fork-triggered workflows and preview deploys cannot read secrets; rotate anything exposed.</li>
+<li>Patch KEV-listed Mitel and Acronis flaws; keep PLCs and RTUs off the internet.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Monday 21 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-21</guid>
+   <pubDate>Mon, 21 Dec 2026 05:37:04 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-21.mp3" length="8098818" type="audio/mpeg"/>
+   <itunes:duration>00:16:52</itunes:duration>
+   <itunes:summary>Polish energy firms Orlen and Tauron hit by cyberattacks; the CSG billing outage stops US water bills; attackers use pull requests to run code in other projects&#x27; build pipelines.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Monday 21 December 2026</h1>
+<p><strong>Top 3:</strong> Orlen and Tauron hit by cyberattacks in Poland · CSG billing outage stops water bills in the US · Pull requests used to run code in other projects' CI and preview builds</p>
+<h2>Official advisories</h2>
+<h3>CISA adds 10 exploited flaws: Mitel MiCollab (8) and Acronis Backup plugin for cPanel (2)</h3>
+<p>Federal deadline for Mitel is today, 21 December; Acronis 1 January 2027. Fix: MiCollab 10.3 HF1 (10.3.0.105) or MiVB SVI R2.1.0.9-6 (MISA-2026-0015); the update also closes two max-severity unauthenticated RCE bugs (CVE-2026-155120, CVE-2026-155121).</p>
+<p>Sources: <a href="https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog">CISA alert</a> (official; read via the <a href="https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-10-known-exploited-vulnerabilities-to-catalog-release-date-december-18-2026-366522">OpenText community copy</a>) · <a href="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/">SecurityWeek</a> (media) · <a href="https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html">Security Affairs</a> (media)</p>
+<h3>PingAM, Barracuda ESG and Drupal in KEV</h3>
+<p>CVE-2026-133146 (PingAM), CVE-2026-151754 (Barracuda ESG) and CVE-2026-154269 (Drupal JSON:API); federal deadline was 20 December. Barracuda's patch does not remove attacker changes.</p>
+<p>Sources: <a href="https://securityboulevard.com/2026/12/daily-ot-security-news-december-18-2026/">Viakoo Daily OT Security News, Security Boulevard</a> (media, citing CISA) · <a href="https://gazewire.com/technology-innovation/cybersecurity/cisa-adds-21-actively-exploited-flaws-to-kev-catalog-including-pingam-and-barracuda-esg">GazeWire</a> (media)</p>
+<h3>Keycloak CVE-2026-127227 (CVSS 9.6)</h3>
+<p>Login through an external identity provider can be abused to become another user, including an administrator. Exploitation is suspected but not confirmed; a public exploit exists. Fixed upstream in 26.8.3; Red Hat updates are available.</p>
+<p>Sources: <a href="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/">BleepingComputer</a> (media)</p>
+<h3>SonicWall SMA 1000 CVE-2026-152654 (CVSS 9.8)</h3>
+<p>Authentication bypass in the management API, exploitation suspected but unconfirmed. Update 12.4.x to 12.4.3-04052 and keep TCP 8443 off the internet; 12.5.x is not affected.</p>
+<p>Sources: <a href="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/">SecurityWeek</a> (media, citing SonicWall SNWLID-2026-0024)</p>
+<h2>Utility sector and OT</h2>
+<h3>Orlen and Tauron hit by cyberattacks</h3>
+<p>Ransomware at Orlen disrupted fuel station payments and gas trading on 17 December; stations were back to normal by late Friday. Tauron is investigating access to two retail subsidiaries with about 6 million customers. No official attribution; the reported ransom demand to Tauron is unconfirmed.</p>
+<p>Sources: <a href="https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions">The Record</a> (media) · <a href="https://www.byteseu.com/2598405/">BankInfoSecurity via Bytes Europe</a> (media)</p>
+<h3>CSG attack stops water billing</h3>
+<p>DC Water and Greensboro cannot mail bills after an attack on billing provider CSG; no recovery date as of 20 December. CSG calls the attack AI-assisted but has published no evidence, and is still assessing data impact.</p>
+<p>Sources: <a href="https://wjla.com/news/local/dc-water-says-customer-data-not-compromised-in-csg-cybersecurity-billing-incident">WJLA</a> (media) · <a href="https://www.greensboro-nc.gov/Home/Components/News/News/23417">City of Greensboro</a> (official; details via <a href="https://securityboulevard.com/2026/12/daily-ot-security-news-december-19-2026/">Viakoo, Security Boulevard</a>, media) · <a href="https://hol.org/blog/csg-forte-cyberattack-outage">HOL</a> (media)</p>
+<h3>Swiss NCSC: surge in attacks on critical infrastructure</h3>
+<p>101 reports in the first two weeks of December, against 82 in all of November, partly blamed on AI agents exploiting known flaws. No attack directly caused an outage.</p>
+<p>Sources: <a href="https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure">The Record</a> (media, citing the Swiss NCSC)</p>
+<h3>NemesIIS (CVE-2026-142748) affects eight Rockwell FactoryTalk products</h3>
+<p>Fix with Microsoft's December .NET Framework update, restart, rotate machine keys and check for compromise. ESET found a worm, "NemesIIS Autohunt", spreading through the flaw.</p>
+<p>Sources: <a href="https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.SD1803.html">Rockwell Automation SD1803</a> (official, vendor) · <a href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/">SecurityWeek</a> (media)</p>
+<h3>WaterISAC weekly vulnerabilities to prioritize</h3>
+<p>IIS, FortiWeb, Apache and Cisco ASA/FTD lead the list; review exposed Cisco VPN devices for compromise back to November.</p>
+<p>Sources: <a href="https://www.waterisac.org/tlpclear-weekly-vulnerabilities-to-prioritize-december-17-2026">WaterISAC, 17 December</a> (sector)</p>
+<h2>Microsoft, Azure and supply chain</h2>
+<h3>Dataverse, Purview and Entra ID flaws disclosed</h3>
+<p>CVE-2026-122186 (Dataverse, SQL injection, 9.3), CVE-2026-125148 (Purview, 9.8) and CVE-2026-109489 (Entra ID, 8.1). No exploitation reported and no customer update named; Microsoft's own advisory could not be opened for this episode, so check the MSRC update guide.</p>
+<p>Sources: <a href="https://freenode.net/article/critical-privilege-flaws-hit-microsoft-entra-dataverse-and-purview">Freenode</a> (media, citing CVE records) · <a href="https://nflo.tech/knowledge-base/2026-12-18-cve-2026-122186-en/">nFLO</a> (media, security firm)</p>
+<h3>Microsoft security scan caused the 13–14 December Azure outage</h3>
+<p>A scan triggered a dormant Host Agent bug; over two dozen services were affected and full recovery took about 18.5 hours. No malicious activity; permanent fix expected by April 2027.</p>
+<p>Sources: <a href="https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/">SecurityWeek</a> (media, citing Microsoft)</p>
+<h3>Pull requests run attacker code in CI and preview builds</h3>
+<p>20 pull requests against 11 projects on 18–19 December, then 14 more from a new account on 20 December. Execution confirmed in gemini-cli and genesis-world; StepSecurity calls the Vercel and Netlify cases inferred, while OX Security describes theft of temporary AWS credentials.</p>
+<p>Sources: <a href="https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack">StepSecurity</a> (media, security firm) · <a href="https://www.ox.security/blog/fork-pull-requests-build-secrets-aws-credentials/">OX Security</a> (media, security firm) · <a href="https://safedep.io/blog/fork-pull-request-attack-returns-trpc-chakra-ui-genesis">SafeDep</a> (media, security firm)</p>
+<h3>1Password explains November breach</h3>
+<p>A fake job interview led to a stolen GitHub token, source code and customer data theft, and malicious code in production. Vault data was not accessed, according to 1Password.</p>
+<p>Sources: <a href="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/">SecurityWeek</a> (media, citing 1Password)</p>
+<h3>Fake fixes in GitHub issues push malware</h3>
+<p>50 malicious replies in 45 repositories, including Codex and Claude Code, ask readers to paste a PowerShell command.</p>
+<p>Sources: <a href="https://gazewire.com/technology-innovation/cybersecurity/fake-github-fixes-target-ai-coding-tools-with-powershell-malware">GazeWire</a> (media, citing BleepingComputer)</p>
+<h2>Other news and regulation</h2>
+<h3>Ireland publishes its NIS2 bill</h3>
+<p>The National Cyber Security Bill 2026 was published on 11 December and is at the start of the legislative process; early warning within 24 hours.</p>
+<p>Sources: <a href="https://www.siliconrepublic.com/enterprise/irelands-cyber-bill-now-is-the-time-for-organisations-to-prepare">Silicon Republic</a> (media)</p>
+<h3>UK Cyber Security and Resilience Bill awaits Royal Assent</h3>
+<p>Text agreed by both Houses; no Royal Assent date as of 15 December. Reporting and registration duties start on dates still to be set.</p>
+<p>Sources: <a href="https://cybersecurityandresiliencebill.com/guides/cyber-security-and-resilience-act">cybersecurityandresiliencebill.com</a> (media, specialist site)</p>
+<h3>New York orders utilities to plan for manual operation and post-quantum encryption</h3>
+<p>Manual operation plans due within 60 days; post-quantum target for the most critical systems is 15 March 2027.</p>
+<p>Sources: <a href="https://www.yahoo.com/news/us/articles/york-orders-utilities-improve-encryption-151357391.html">Utility Dive via Yahoo</a> (media)</p>
+<h3>Russian sentenced for Sector16 attacks on oil and gas systems</h3>
+<p>Artem Revenskii received 100 months in a US prison.</p>
+<p>Sources: <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">SecurityWeek</a> (media) · <a href="https://securityboulevard.com/2026/12/daily-ot-security-news-december-18-2026/">Viakoo Daily OT Security News, Security Boulevard</a> (media, citing the US Justice Department)</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Patch Mitel MiCollab, Keycloak, PingAM and SonicWall SMA 1000 before the holidays, and check for compromise.</li>
+<li>Make sure pull requests from outsiders cannot run in jobs or preview builds that can read secrets.</li>
+<li>Restrict GitHub tokens by network and lifetime, and require a second person for production releases.</li>
+<li>Check the MSRC update guide for Dataverse, Purview and Entra ID, and review recent role changes.</li>
+<li>Rehearse a week without your billing, payment or portal supplier, and confirm the holiday on-call list.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Friday 18 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-18</guid>
+   <pubDate>Fri, 18 Dec 2026 05:25:26 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-18.mp3" length="6084332" type="audio/mpeg"/>
+   <itunes:duration>00:16:53</itunes:duration>
+   <itunes:summary>Microsoft confirms IIS2Bleed exploitation; Cisco ASA and FortiWeb flaws under attack; Redis breached via stolen GitHub token and malicious CI workflows.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Friday 18 December 2026</h1>
+<p><strong>Top 3:</strong> Microsoft confirms exploitation of IIS2Bleed (CISA deadline 19 Dec) · Cisco ASA/FTD CVSS 10 VPN flaw and FortiWeb admin-takeover bug under attack · Redis breach: stolen GitHub token used to push secret-dumping workflows</p>
+<h2>Official advisories</h2>
+<h3>CISA adds 22 exploited vulnerabilities to KEV</h3>
+<p>CISA added 22 actively exploited flaws on 16 December (Cisco, Fortinet, Microsoft, F5, Veeam, Zyxel, SAP NetWeaver and others). 18 are due 19 December, 4 on 30 December.
+Sources: <a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA alert</a> (official) · <a href="https://securityboulevard.com/2026/12/daily-ot-security-news-december-17-2026/">Viakoo Daily OT Security News, Security Boulevard</a> (media)</p>
+<h3>IIS2Bleed (CVE-2026-145705) exploited</h3>
+<p>HTTP.sys out-of-bounds read leaks privileged memory (machineKeys, connection strings), chainable to RCE via ViewState. Patched in December Patch Tuesday; Microsoft confirms exploitation; in KEV. Workaround: disable HTTP/2 and HTTP/3 in HTTP.sys; rotate secrets on exposed servers.
+Sources: <a href="https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/">SecurityWeek</a> (media, citing Microsoft advisory)</p>
+<h3>Cisco ASA/FTD CVE-2026-131524 (CVSS 10) exploited</h3>
+<p>Unauthenticated root RCE in the VPN web server when SSL VPN or IKEv2 remote access is enabled. No workaround; upgrade. Four related SSL VPN bugs need newer builds.
+Sources: <a href="https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/">SecurityWeek</a> (media, citing Cisco advisory) · <a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA alert</a> (official)</p>
+<h3>FortiWeb CVE-2026-142383 – backdoors survive patching</h3>
+<p>Path traversal gives unauthenticated admin; attackers add admin accounts, steal config and TLS keys. Patch, then audit admin accounts and rotate secrets.
+Sources: <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html">The Hacker News</a> (media) · <a href="https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/">SecurityWeek</a> (media)</p>
+<h3>Barracuda ESG CVE-2026-151754 exploited</h3>
+<p>Unauthenticated command injection, limited exploitation (root, persistence, log deletion). Not yet in KEV. Patch BNSF-40690; 9.1.x and older must upgrade to 9.4.
+Sources: <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html">The Hacker News</a> (media, citing Barracuda and Mandiant)</p>
+<h2>Utility sector and OT</h2>
+<h3>Censys: TURNTAG exposure data</h3>
+<p>New Censys analysis of the STRUVITE/TURNTAG campaign against Rockwell MicroLogix and CompactLogix PLCs: exposure roughly halved in 2026, but 1,300+ MicroLogix and ~1,000 CompactLogix still online in December, across 25+ countries. No new public alerts from WaterISAC, E-ISAC or EE-ISAC in the last 24 hours.
+Sources: <a href="https://industrialcyber.co/industrial-cyber-attacks/censys-validates-turntag-attacks-against-industrial-plcs-traces-exposed-rockwell-controller-targets-across-countries/">Industrial Cyber</a> (media)</p>
+<h3>Mitsubishi GX Works3 authentication bypass (CVE-2026-128787)</h3>
+<p>Block Password bypass exposes protected PLC program logic; all versions, no fix planned; workaround via project security version 2. No exploitation reported.
+Sources: <a href="https://securityboulevard.com/2026/12/daily-ot-security-news-december-17-2026/">Viakoo Daily OT Security News, Security Boulevard</a> (media, summarising CISA ICSA-26-349-02)</p>
+<h3>TA393 hack-for-hire phishing targets Gulf energy sector</h3>
+<p>Proofpoint: slow "conversation starter" phishing and Evilginx real-time Microsoft credential theft against government, investment and energy organisations and their advisers.
+Sources: <a href="https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html">The Hacker News</a> (media, citing Proofpoint)</p>
+<h2>Microsoft, Azure and supply chain</h2>
+<h3>Redis breach via CI/CD</h3>
+<p>Stolen credentials and a compromised engineer's GitHub token used to push 26 secret-dumping workflows to nine public repos; customer DB backups exposed; GitHub Actions disabled in 208 repos; new OSS signing key.
+Sources: <a href="https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/">SecurityWeek</a> (media, citing Redis disclosure)</p>
+<h3>Bex compromise: secrets in public CI logs</h3>
+<p>Unsigned commits altered a log redactor so secrets were printed into world-readable GitHub Actions logs.
+Sources: <a href="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">The Hacker News</a> (media) · <a href="https://socket.dev/blog/bex-compromise">Socket</a> (media) · <a href="https://www.stepsecurity.io/blog/bex-co-bex-compromise">StepSecurity</a> (media)</p>
+<h3>AI agent "skill rotsquatting"</h3>
+<p>Bloom Security registered abandoned package names referenced by AI agent skills; 200,000+ downloads in 48 hours, including Fortune 500 agents.
+Sources: <a href="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html">The Hacker News</a> (media)</p>
+<h3>Node.js 26 JSON.parse flaw (CVE-2026-143945) and PHP fixes</h3>
+<p>V8 use-after-free, CVSS 9.8; upgrade to 26.15.1 (22 and 24 unaffected; no exploitation seen). PHP fixed 15 flaws, 5 critical.
+Sources: <a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html">The Hacker News – Node.js</a> (media) · <a href="https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/">SecurityWeek – PHP</a> (media)</p>
+<h3>US Justice Department breach reportedly via NemesIIS</h3>
+<p>Legacy crisis-communications system in AWS GovCloud breached; database backups reportedly stolen. DOJ confirms an attack, not the vector or data theft (media reports only).
+Sources: <a href="https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/">SecurityWeek</a> (media, citing Forbes and Gambit Security)</p>
+<h2>Other news and regulation</h2>
+<h3>France passes NIS2 transposition</h3>
+<p>Final adoption 14–15 December; 15,000+ entities in 18 sectors; 24h/72h/1-month reporting; fines up to €10M or 2%. 36 decrees pending; full compliance targeted end-2028.
+Sources: <a href="https://brusselssignal.eu/2026/12/french-lawmakers-pass-sweeping-cybersecurity-bill-covering-over-15000-organisations/">Brussels Signal</a> (media)</p>
+<h3>UK Cyber Security and Resilience Bill clears Parliament</h3>
+<p>Last amendment agreed 14 December; Royal Assent expected shortly; commencement regulations not yet published. Secondary source; await official confirmation.
+Sources: <a href="https://cybersecurityandresiliencebill.com/blog/cyber-security-resilience-bill-passes-parliament">cybersecurityandresiliencebill.com</a> (media)</p>
+<h3>US State Department takes systems offline</h3>
+<p>Reuters exclusive based on an internal memo: some systems offline after a "potential security incident". No official details yet.
+Sources: <a href="https://www.usnews.com/news/us/articles/2026-12-17/exclusive-us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows">US News / Reuters</a> (media, headline only)</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Work the CISA KEV batch before 19 December, starting with IIS2Bleed on all IIS/ASP.NET hosts; rotate machine keys and connection strings on exposed servers.</li>
+<li>Upgrade Cisco ASA/FTD VPN, FortiWeb and Barracuda ESG; hunt for rogue FortiWeb admin accounts.</li>
+<li>Run a CI/CD fire drill: which tokens can push workflows, which secrets reach workflows, are secrets ever logged? Prefer OIDC federation and signed commits.</li>
+<li>Inventory and pin AI agent skills and coding-assistant plugins.</li>
+<li>Update the regulatory map for France NIS2 and the UK act; make sure you can support customers' 24-hour early warnings.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Thursday 17 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 05:24:40 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-17.mp3" length="3426182" type="audio/mpeg"/>
+   <itunes:duration>00:07:08</itunes:duration>
+   <itunes:summary>The Exchange OWA zero-day is still unpatched after the December update; Dragos finds water-facility hacks far wider than thought; hijacked bot accounts and malicious VS Code extensions target CI/CD secrets.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Thursday 17 December 2026</h1>
+<p>A quieter news day: this episode is shorter and pulls together this week's items that still need attention.</p>
+<h2>Exchange zero-day still exploited; December update is not a fix</h2>
+<p>CVE-2026-145693 (CVSS 9.3), an on-premises Exchange Server spoofing flaw exploited via crafted emails opened in Outlook on the web, remains unpatched. Microsoft's December Exchange SE update does not fix it; keep the published mitigation in place. Exchange Online is already protected.</p>
+<p>Bronnen: The Hacker News (media) – https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html · SecurityWeek (media) – https://securityweek.com/microsoft-warns-of-exploited-exchange-zero-day · Windows Report (media) – https://windowsreport.com/microsoft-releases-december-2026-exchange-server-se-security-updates/</p>
+<h2>CISA KEV: six exploited flaws, including .NET Framework and F5 BIG-IP APM</h2>
+<p>On 9 December CISA added CVE-2026-142748 (Microsoft .NET Framework code injection), CVE-2026-145717 (F5 BIG-IP APM eval injection), plus flaws in Cisco Secure Email Gateway, the Linux kernel, WhatsApp and F5 AI Guardrails.</p>
+<p>Bronnen: CISA (officieel) – https://content.govdelivery.com/accounts/USDHSCISA/bulletins/435cb4d</p>
+<h2>Water facility hacks far wider than thought (Dragos)</h2>
+<p>Dragos says hundreds of US water facilities and thousands of industrial devices in more than two dozen countries were hit in two July waves. The second wave used new ICS malware, TURNTAG, by a group called STRUVITE, with technical overlap to the Iran-linked Cyber Av3ngers. No official US attribution yet.</p>
+<p>Bronnen: NPR via OPB (media) – https://www.opb.org/article/2026/12/09/hacks-on-water-facilities-more-widespread-than-previously-thought-new-research-finds/</p>
+<h2>CISA ICS advisories: Ignition MQTT Engine, Sungrow, CyberPower</h2>
+<p>Seven ICS advisories on 10 December, including the Cirrus Link MQTT Engine module for Inductive Automation Ignition, Sungrow Logger1000A and CyberPower PowerPanel Business Edition.</p>
+<p>Bronnen: CISA (officieel) – https://content.govdelivery.com/accounts/USDHSCISA/bulletins/435d942</p>
+<h2>Supply chain: hijacked bot accounts, malicious VS Code extensions, fake MCP servers</h2>
+<p>Two HashiCorp bot accounts pushed malicious branches to 12 repos to steal CI/CD secrets and cloud tokens. Microsoft removed 131 malicious VS Code Marketplace extensions. Fake MCP servers and coding-agent skills target AI-assisted developers. Media and researcher reports, not yet in an official advisory.</p>
+<p>Bronnen: The Hacker News (media) – https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html</p>
+<h2>UK: ransomware payment ban for public sector and CNI</h2>
+<p>The UK plans to bar public bodies and critical national infrastructure operators from paying ransoms, with mandatory incident reporting and pre-payment notification for others. No start date yet.</p>
+<p>Bronnen: The Hacker News (media) – https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html · Infosecurity Magazine (media) – https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-public/</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Find any on-prem Exchange (including hybrid management servers) and confirm the OWA zero-day mitigation.</li>
+<li>Roll out the .NET Framework fix to servers and build agents; check for F5 BIG-IP APM.</li>
+<li>Review bot and automation tokens in source control and pipelines: shorter lifetimes, narrower scopes, alerts on unexpected branch pushes.</li>
+<li>Move to an allow list for VS Code extensions and AI coding tools.</li>
+<li>Read the Dragos findings and the Ignition and Sungrow advisories against your own OT exposure and supply chain.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Wednesday 16 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-16</guid>
+   <pubDate>Wed, 16 Dec 2026 05:24:47 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-16.mp3" length="6764071" type="audio/mpeg"/>
+   <itunes:duration>00:14:05</itunes:duration>
+   <itunes:summary>A self-spreading worm now exploits the NemesIIS ASP.NET flaw; the EU sanctioned an Iranian IRGC unit behind refrigeration-controller sabotage; Microsoft details a supply chain attack via Deutz SerDia diagnostic updates.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Wednesday 16 December 2026</h1>
+<h2>CISA KEV: VMware vCenter and ONLYOFFICE added (deadline 18 December)</h2>
+<p>CISA added an unauthenticated vCenter Server authentication bypass in VMware Directory Service (CVE-2026-123903, CVSS 9.8; fixed in 9.1.2, 9.0.2.0300 and 8.0 U3m) and an ONLYOFFICE Workspace ViewState RCE (CVE-2026-142119, CVSS 9.8; fixed in 12.9.0) on 15 December. The federal deadline is 18 December. The CISA page did not load this morning; details come from the secondary report.</p>
+<p>Sources:
+- CISA alert, 15 Dec 2026 (official, found in search; page not opened): https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
+- SecurityOnline (media): https://securityonline.info/cisa-kev-catalog-vmware-vcenter-onlyoffice/</p>
+<h2>European agencies: no new items</h2>
+<p>No new publications found from CCB, NCSC-NL or ENISA in the last 24 hours. The UK NCSC's NemesIIS guidance from last week still applies.</p>
+<h2>EU sanctions IRGC unit Shahid Kaveh over supermarket refrigeration sabotage</h2>
+<p>On 14 December the EU Council sanctioned the IRGC cyber unit Shahid Kaveh and three individuals. In October the unit manipulated refrigeration controllers at 700+ European supermarkets, raising freezer temperatures to 50 °C (at least 15 fires); attacks on small hydroelectric installations are also mentioned. SecurityWeek says the unit uses the CyberAv3ngers persona known from attacks on US water utilities. The EU Council notice itself was not opened.</p>
+<p>Sources:
+- SecurityWeek (media): https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/
+- The Record (media): https://therecord.media/iran-cyberattacks-france-eu</p>
+<h2>Australia: CI-ISAC threat level raised; energy retailers' customer systems breached</h2>
+<p>CI-ISAC raised Australia's threat level to Elevated on 10 December. Energy Queensland (Yurika customer-usage portal) and Origin (1Bill) reported unauthorised access to customer systems; no impact on power or water supply.</p>
+<p>Sources:
+- Security Boulevard, Daily OT Security News 15 Dec (media digest): https://securityboulevard.com/2026/12/daily-ot-security-news-december-15-2026/
+- CI-ISAC advisory (sector, cited by the digest): https://ci-isac.org.au/resources-posts/ci-isac-raises-cyber-threat-level-to-elevated</p>
+<h2>WaterISAC: reminder on FBI ARTEX warning</h2>
+<p>No new WaterISAC posts since 10 December. Its November note on the FBI FLASH about the ARTEX agentic intrusion framework highlights utility exposure via billing portals, integrator remote access and cloud-connected tools.</p>
+<p>Sources:
+- WaterISAC (sector): https://www.waterisac.org/tlpclear-fbi-warns-threat-actors-are-weaponizing-artex-ai-penetration-testing-framework
+- FBI FLASH (official, linked by WaterISAC): https://www.ic3.gov/CSA/2026/261113.pdf</p>
+<h2>NemesIIS Autohunt: self-spreading worm exploits ASP.NET flaw CVE-2026-142748</h2>
+<p>ESET describes a worm that scans country IP ranges, exploits unpatched IIS/ASP.NET servers and drops a downloader. Huntress counts at least 3,395 affected servers; Previdian logged 289,100+ attempts from 76 countries. Apply both the 8 December .NET update and the 10 December out-of-band IIS update (CVE-2026-105519), restart, hunt for web shells and rotate machine keys.</p>
+<p>Sources:
+- The Hacker News (media, citing ESET, Huntress, Previdian): https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+- MSRC customer guidance on CVE-2026-105519 (official): https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519</p>
+<h2>Deutz SerDia update channel compromised (Microsoft)</h2>
+<p>Attackers compromised a hosting domain serving updates for Deutz's SerDia engine-diagnostic software (deutz.com itself unaffected). From 2 December, scripts stole browser, Windows, VPN, email, SSH, cloud and developer credentials (AWS, git, Kubernetes, Docker, npm) from 1,000+ devices across hundreds of organisations. Microsoft suspects automation with an agentic framework possibly derived from ARTEX. Block the updater, rebuild affected endpoints, rotate credentials.</p>
+<p>Sources:
+- SecurityWeek (media, citing Microsoft Threat Intelligence, 14 Dec): https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/</p>
+<h2>Bex: malicious commits dump production secrets into public GitHub Actions logs</h2>
+<p>Commits pushed directly to main under the maintainer's identity exfiltrated the production kubeconfig and printed encoded Kubernetes secrets into public build logs, after patching the log redactor. Search CI logs for "EXFILB64::" and treat build logs as an egress channel.</p>
+<p>Sources:
+- The Hacker News (media, citing Socket and StepSecurity): https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html</p>
+<h2>Zotero MCP server release hijacked; unpatched orjson flaws</h2>
+<p>Version 0.18.1 of zotero-mcp-server was published with malware to PyPI, the MCP Registry and GHCR (last good: 0.18.0). Separately, five unpatched critical orjson flaws include key-cache poisoning that can forge JWT claims; scanners report affected versions as clean; Trail of Bits offers the meteorjson fork.</p>
+<p>Sources:
+- The Hacker News (media): https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
+- CSA CISO Daily Briefing, 15 Dec (media/research): https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-15/
+- Trail of Bits (research): https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+- CERT/CC VU#691395 (official): https://kb.cert.org/vuls/id/691395</p>
+<h2>Exchange OWA zero-day CVE-2026-145693: still no permanent patch reported</h2>
+<p>Media still describe no permanent fix; keep Microsoft's mitigation in place and check the Microsoft advisory for changes.</p>
+<p>Sources:
+- The Hacker News (media): https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html</p>
+<h2>UK Cyber Security and Resilience Bill clears Parliament</h2>
+<p>On 14 December the Commons agreed Lords Amendment 107B (a government statement on additional in-scope activities within 12 months of Royal Assent). Royal Assent is next; no date yet. Duties include 24/72-hour incident reporting and bringing managed service providers into scope.</p>
+<p>Sources:
+- Wisevoter (media): https://wisevoter.com/world/uk/2026/12/15/commons-agrees-lords-amendment-cyber-security-bill
+- Precursor Security bill tracker (media, commercial): https://cybersecurityandresiliencebill.com/blog/cyber-security-resilience-bill-lords-commons-reasons-7-december-2026
+- UK Parliament bill page (official, not opened): https://bills.parliament.uk/bills/4035</p>
+<h2>France adopts NIS2 transposition law</h2>
+<p>Final parliamentary approval on 15 December (Senate 342–1). About 15,000 essential and important entities across 18 sectors including energy; 24-hour incident notification to ANSSI, 72-hour update, final report within one month; fines up to €10m or 2% of global turnover.</p>
+<p>Sources:
+- Solutions Numériques (media): https://solutions-numeriques.com/nis2-la-loi-resilience-definitivement-adoptee-15-000-organisations-concernees</p>
+<h2>Akira ransomware disrupted (Operation Dystopia)</h2>
+<p>Europol/Eurojust-coordinated action across 13 countries seized or disrupted 300+ servers and domains and €3m+; a suspected bulletproof hosting provider was arrested in Romania. The leak site remains online.</p>
+<p>Sources:
+- SecurityWeek (media): https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/
+- The Hacker News (media): https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
+- Europol (official, cited by the OT digest; not opened): https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation</p>
+<h2>Suspected AI agent exploits Citrix NetScaler SVM flaw CVE-2026-141110</h2>
+<p>Defused Cyber reports an apparently autonomous agent used the public proof of concept, then spent about six hours on reconnaissance and config theft. Single-source report. Patch and keep SVM management interfaces off untrusted networks.</p>
+<p>Sources:
+- The Hacker News (media, citing Defused Cyber): https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Verify both December IIS/ASP.NET updates and restarts on every internet-facing server; hunt for web shells; rotate machine keys where in doubt.</li>
+<li>Patch vCenter and ONLYOFFICE before 18 December; keep vCenter management off the internet.</li>
+<li>Harden pipelines: PRs and signed commits on main, build logs as sensitive data, pin developer and MCP tool versions, check orjson use in token handling.</li>
+<li>Brief utility customers on the Iranian sanctions and exposed controllers; check your incident process supports 24-hour reporting under the UK and French regimes.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Morning Cyber News – Tuesday 15 December 2026</title>
+   <guid isPermaLink="false">mcn-2026-12-15</guid>
+   <pubDate>Tue, 15 Dec 2026 05:28:47 +0000</pubDate>
+   <enclosure url="https://be-puzzle-it.github.io/MorningCyberNews/episodes/morning-cyber-news-2026-12-15.mp3" length="4478430" type="audio/mpeg"/>
+   <itunes:duration>00:12:26</itunes:duration>
+   <itunes:summary>UK blames Russia&#x27;s FSB Centre 16 for a June attack on the energy sector; a critical Vite dev-server flaw is being exploited and is in CISA KEV; Microsoft fixed the SoftSeal Microsoft 365 flaw that let phishing pass SPF and DMARC checks.</itunes:summary>
+   <description><![CDATA[<h1>Morning Cyber News – Tuesday 15 December 2026</h1>
+<h2>UK attributes June energy-sector cyber attack to Russia's FSB Centre 16</h2>
+<p>The UK government says Russia's FSB "almost certainly" attacked a British energy-sector target in June. It is the first Russian state attack on UK energy infrastructure that London has called out publicly. The impact was limited, the target is unnamed, and the unit has been sanctioned. The same unit (Berserk Bear / Energetic Bear / Dragonfly) is linked to the December 2025 Polish grid attack. Its known methods, from the July 2026 joint advisory: weak SNMP community strings, Cisco Smart Install and other old router flaws, and weak web management portals.
+Sources:
+- Euronews (media): https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector
+- Computer Weekly (media): https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector
+- NCSC joint advisory on FSB Centre 16, July 2026 (official): https://www.ncsc.gov.uk/news/uk-and-allies-urge-critical-sectors-to-improve-defences-against-russian-intelligence-targeting</p>
+<h2>Second exploited IIS flaw (CVE-2026-105519), out-of-band fix</h2>
+<p>CVSS 8.1 path-equivalence flaw in IIS, exploitable without authentication when ASP.NET Forms authentication and configuration-based access rules are used. Microsoft confirms active exploitation. In CISA KEV, with a federal deadline of 13 December. Censys counts about 72,000 IIS hosts with Forms-style logins (not confirmed vulnerable). Patch, reboot, verify, and rotate machine keys if compromise is suspected.
+Sources:
+- The Hacker News (media, citing Microsoft and CISA): https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html</p>
+<h2>F5 BIG-IP APM flaw exploited (CVE-2026-145717)</h2>
+<p>CVSS 9.8 unauthenticated code execution in BIG-IP APM when a VDI profile is configured. Hotfixes exist for the 21.1, 17.5 and 17.1 branches. A second exploited flaw affects F5 AI Guardrails, but only with a non-default setting and admin access. Both added to CISA KEV on 9 December.
+Sources:
+- The Hacker News (media): https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</p>
+<h2>Microsoft 365 "SoftSeal" spoofing flaw (ADV260002)</h2>
+<p>Attackers relayed mail through their own tenant with a forged header, so the mail passed SPF, DMARC and ARC checks. One campaign impersonated 101 brands, with an estimated 10 million emails since October. Microsoft fixed it on 6 December and says no customer action is needed. Still worth doing: DKIM on all outbound mail, DMARC moving to quarantine or reject, and a look back at mail spoofing your domain.
+Sources:
+- BleepingComputer (media, citing Microsoft ADV260002 and Guardio): https://bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails</p>
+<h2>Vite dev server RCE exploited (CVE-2026-140097)</h2>
+<p>CVSS 9.1 unauthenticated RCE when the Vite dev server is exposed to a network. Fixed in 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7. Attackers from 700+ IPs are planting backdoors and SSH keys and stealing cloud and AI credentials. In CISA KEV since 11 December.
+Sources:
+- SecurityWeek (media, citing VulnCheck, Unit 42 and CISA): https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/</p>
+<h2>White House memorandum NSPM-19 after attacks on state systems</h2>
+<p>Orders a cybersecurity review of federal civilian agencies and sets basic security conditions for some state grants. Follows AI-driven attacks on payroll and unemployment systems in more than a dozen states. No new duties for utilities.
+Sources:
+- SecurityWeek (media): https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/
+- SecurityWeek on SSA connections (media): https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/</p>
+<h2>Ransomware takedowns: Chaos and Kazu</h2>
+<p>German police seized the Chaos ransomware leak sites. Chaos is the former BlackSuit/Royal operation, linked to more than 670 victims. A suspected Kazu ransomware operator was arrested in Morocco.
+Sources:
+- SecurityWeek (media): https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/
+- Security Affairs (media): https://securityaffairs.com/205293/cyber-crime/operation-checkmate-disrupts-chaos-ransomware-network-linked-to-670-victims.html
+- SecurityWeek (media): https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/</p>
+<h2>ENISA becomes a CVE Program root (not yet verified with ENISA)</h2>
+<p>Sources:
+- SC Media via the Cloud Security Alliance CISO Daily Briefing (media): https://www.scworld.com/brief/european-union-agency-for-cybersecurity-achieves-top-level-root-status-in-global-vulnerability-program</p>
+<h2>What this means for you today</h2>
+<ol>
+<li>Brief utility customers on the FSB Centre 16 attribution, using the NCSC checklist for network devices.</li>
+<li>Verify that the IIS out-of-band update is applied on every internet-facing server, and rotate machine keys where needed.</li>
+<li>Find exposed Vite dev servers, upgrade them, and rotate the credentials on those machines.</li>
+<li>Tighten DKIM and DMARC, and patch BIG-IP APM.</li>
+</ol>]]></description>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
